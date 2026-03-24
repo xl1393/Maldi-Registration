@@ -1,0 +1,1490 @@
+Found 3 result(s) for '"MALDI imaging" "Allen Mouse Brain" "registration" affine non-rigid pipeline':
+
+## Automatic 3D Non-linear Registration of Mass Spectrometry Imaging ...
+**URL:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6691508/
+
+Automatic 3D Non-linear Registration of Mass Spectrometry Imaging and Magnetic Resonance Imaging Data - PMC
+
+
+[Skip to main content](#main-content)
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/us_flag.svg)
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/icon-dot-gov.svg)
+
+**Official websites use .gov**
+  
+A
+**.gov** website belongs to an official
+government organization in the United States.
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/icon-https.svg)
+
+**Secure .gov websites use HTTPS**
+  
+A **lock** (
+
+Lock
+
+Locked padlock icon
+
+) or **https://** means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+[![NCBI home page](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/ncbi-logos/nih-nlm-ncbi--white.svg)](https://www.ncbi.nlm.nih.gov/)
+
+
+
+
+
+
+
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/search.svg)
+Search
+
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/person.svg)
+Log in
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/expand_less.svg)
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/expand_more.svg)
+
+
+* [Dashboard](https://www.ncbi.nlm.nih.gov/myncbi/)
+* [Publications](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+* [Account settings](https://www.ncbi.nlm.nih.gov/account/settings/)
+* Log out
+
+Search…
+
+
+
+Search NCBI
+
+Primary site navigation
+
+
+![Close](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/usa-icons/close.svg)
+
+
+
+Search
+
+
+
+![Search](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE1LjUgMTRoLS43OWwtLjI4LS4yN0E2LjQ3MSA2LjQ3MSAwIDAgMCAxNiA5LjUgNi41IDYuNSAwIDEgMCA5LjUgMTZjMS42MSAwIDMuMDktLjU5IDQuMjMtMS41N2wuMjcuMjh2Ljc5bDUgNC45OUwyMC40OSAxOWwtNC45OS01em0tNiAwQzcuMDEgMTQgNSAxMS45OSA1IDkuNVM3LjAxIDUgOS41IDUgMTQgNy4wMSAxNCA5LjUgMTEuOTkgMTQgOS41IDE0eiIvPjwvc3ZnPg==)
+
+
+
+Logged in as:
+
+* [Dashboard](https://www.ncbi.nlm.nih.gov/myncbi/)
+* [Publications](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+* [Account settings](https://www.ncbi.nlm.nih.gov/account/settings/)
+
+Log in
+
+![PMC search open icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/search.svg)
+![PMC search close ison](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/close.svg)
+
+Search PMC Full-Text Archive
+
+
+
+
+Search in PMC
+![Search](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/usa-icons-bg/search--white.svg)
+
+* [Journal List](/journals/)
+* [User Guide](/about/userguide/)
+
+* ![Open resources icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/more_vert.svg)
+* [![View on publisher site icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/launch.svg)](https://doi.org/10.1021/acs.analchem.9b00854 "View on publisher site")
+* [![Download PDF icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/file_download.svg)](pdf/nihms-1035893.pdf "Download PDF")
+* ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/action-bookmark-full.svg)
+  ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/action-bookmark-empty.svg)
+* ![Cite icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/format_quote.svg)
+* ![Show article permalink icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/share.svg)
+
+  PERMALINK
+  ---------
+
+  ![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/content_copy.svg)
+  Copy
+
+![Open article navigation icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/list.svg)
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.  
+Learn more:
+[PMC Disclaimer](/about/disclaimer/)
+|
+[PMC Copyright Notice](/about/copyright/)
+
+![NIHPA Author Manuscripts logo](https://cdn.ncbi.nlm.nih.gov/pmc/banners/logo-nihpa.png)
+
+Anal Chem
+
+. Author manuscript; available in PMC: 2020 May 7.
+
+*Published in final edited form as:* Anal Chem. 2019 Apr 22;91(9):6206–6216. doi: [10.1021/acs.analchem.9b00854](https://doi.org/10.1021/acs.analchem.9b00854)
+
+* [Search in PMC](https://pmc.ncbi.nlm.nih.gov/search/?term="Anal%20Chem"[jour])
+* [Search in PubMed](https://pubmed.ncbi.nlm.nih.gov/?term="Anal%20Chem"[jour])
+* [View in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term="Anal%20Chem"[Title%20Abbreviation])
+* [Add to search](?term="Anal%20Chem"[jour])
+
+Automatic 3D Non-linear Registration of Mass Spectrometry Imaging and Magnetic Resonance Imaging Data
+=====================================================================================================
+
+[Walid M Abdelmoula](https://pubmed.ncbi.nlm.nih.gov/?term="Abdelmoula%20WM"[Author])
+
+### Walid M Abdelmoula
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Walid M Abdelmoula](https://pubmed.ncbi.nlm.nih.gov/?term="Abdelmoula%20WM"[Author])
+
+1, [Michael S Regan](https://pubmed.ncbi.nlm.nih.gov/?term="Regan%20MS"[Author])
+
+### Michael S Regan
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Michael S Regan](https://pubmed.ncbi.nlm.nih.gov/?term="Regan%20MS"[Author])
+
+1, [Begona GC Lopez](https://pubmed.ncbi.nlm.nih.gov/?term="Lopez%20BGC"[Author])
+
+### Begona GC Lopez
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Begona GC Lopez](https://pubmed.ncbi.nlm.nih.gov/?term="Lopez%20BGC"[Author])
+
+1, [Elizabeth C Randall](https://pubmed.ncbi.nlm.nih.gov/?term="Randall%20EC"[Author])
+
+### Elizabeth C Randall
+
+2Department of Radiology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Elizabeth C Randall](https://pubmed.ncbi.nlm.nih.gov/?term="Randall%20EC"[Author])
+
+2, [Sean Lawler](https://pubmed.ncbi.nlm.nih.gov/?term="Lawler%20S"[Author])
+
+### Sean Lawler
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Sean Lawler](https://pubmed.ncbi.nlm.nih.gov/?term="Lawler%20S"[Author])
+
+1, [Ann C Mladek](https://pubmed.ncbi.nlm.nih.gov/?term="Mladek%20AC"[Author])
+
+### Ann C Mladek
+
+3Department of Radiation Oncology, Mayo Clinic, 200 First St SW, Rochester MN 55902, USA
+
+Find articles by [Ann C Mladek](https://pubmed.ncbi.nlm.nih.gov/?term="Mladek%20AC"[Author])
+
+3, [Michal O Nowicki](https://pubmed.ncbi.nlm.nih.gov/?term="Nowicki%20MO"[Author])
+
+### Michal O Nowicki
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Michal O Nowicki](https://pubmed.ncbi.nlm.nih.gov/?term="Nowicki%20MO"[Author])
+
+1, [Bianca M Marin](https://pubmed.ncbi.nlm.nih.gov/?term="Marin%20BM"[Author])
+
+### Bianca M Marin
+
+3Department of Radiation Oncology, Mayo Clinic, 200 First St SW, Rochester MN 55902, USA
+
+Find articles by [Bianca M Marin](https://pubmed.ncbi.nlm.nih.gov/?term="Marin%20BM"[Author])
+
+3, [Jeffrey N Agar](https://pubmed.ncbi.nlm.nih.gov/?term="Agar%20JN"[Author])
+
+### Jeffrey N Agar
+
+4Department of Chemistry and Chemical Biology, Northeastern University, 412 TF (140 The Fenway), Boston, MA 02111, USA
+
+Find articles by [Jeffrey N Agar](https://pubmed.ncbi.nlm.nih.gov/?term="Agar%20JN"[Author])
+
+4, [Kristin R Swanson](https://pubmed.ncbi.nlm.nih.gov/?term="Swanson%20KR"[Author])
+
+### Kristin R Swanson
+
+5Mathematical NeuroOncology Lab, Department of Neurosurgery, Mayo Clinic, 5777 E. Mayo Blvd, Phoenix AZ 85054, USA
+
+Find articles by [Kristin R Swanson](https://pubmed.ncbi.nlm.nih.gov/?term="Swanson%20KR"[Author])
+
+5, [Tina Kapur](https://pubmed.ncbi.nlm.nih.gov/?term="Kapur%20T"[Author])
+
+### Tina Kapur
+
+2Department of Radiology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+Find articles by [Tina Kapur](https://pubmed.ncbi.nlm.nih.gov/?term="Kapur%20T"[Author])
+
+2, [Jann N Sarkaria](https://pubmed.ncbi.nlm.nih.gov/?term="Sarkaria%20JN"[Author])
+
+### Jann N Sarkaria
+
+3Department of Radiation Oncology, Mayo Clinic, 200 First St SW, Rochester MN 55902, USA
+
+Find articles by [Jann N Sarkaria](https://pubmed.ncbi.nlm.nih.gov/?term="Sarkaria%20JN"[Author])
+
+3, [William Wells](https://pubmed.ncbi.nlm.nih.gov/?term="Wells%20W"[Author])
+
+### William Wells
+
+2Department of Radiology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+6Computer Science and Artificial Intelligence Laboratory, MIT, Cambridge, MA 02139, USA
+
+Find articles by [William Wells](https://pubmed.ncbi.nlm.nih.gov/?term="Wells%20W"[Author])
+
+2,6, [Nathalie YR Agar](https://pubmed.ncbi.nlm.nih.gov/?term="Agar%20NYR"[Author])
+
+### Nathalie YR Agar
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+2Department of Radiology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+7Department of Cancer Biology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, MA 02115
+
+Find articles by [Nathalie YR Agar](https://pubmed.ncbi.nlm.nih.gov/?term="Agar%20NYR"[Author])
+
+1,2,7
+
+* Author information
+* Article notes
+* Copyright and License information
+
+1Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+2Department of Radiology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, USA
+
+3Department of Radiation Oncology, Mayo Clinic, 200 First St SW, Rochester MN 55902, USA
+
+4Department of Chemistry and Chemical Biology, Northeastern University, 412 TF (140 The Fenway), Boston, MA 02111, USA
+
+5Mathematical NeuroOncology Lab, Department of Neurosurgery, Mayo Clinic, 5777 E. Mayo Blvd, Phoenix AZ 85054, USA
+
+6Computer Science and Artificial Intelligence Laboratory, MIT, Cambridge, MA 02139, USA
+
+7Department of Cancer Biology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, MA 02115
+
+✉
+
+*Corresponding Author:* Nathalie Y. R. Agar, Department of Neurosurgery, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA 02115, 617-525-7374, Nathalie\_Agar@dfci.harvard.edu
+
+Issue date 2019 May 7.
+
+[PMC Copyright notice](/about/copyright/)
+
+PMCID: PMC6691508  NIHMSID: NIHMS1035893  PMID: [30932478](https://pubmed.ncbi.nlm.nih.gov/30932478/)
+
+The publisher's version of this article is available at [Anal Chem](https://doi.org/10.1021/acs.analchem.9b00854)
+
+Abstract
+--------
+
+Multimodal integration between mass spectrometry imaging (MSI) and radiology-established modalities such as magnetic resonance imaging (MRI) would allow the investigations of key questions in complex biological systems such as the central nervous system. Such integration would provide complementary multiscale data to bridge the gap between molecular and anatomical phenotypes, potentially revealing new insights into molecular mechanisms underlying anatomical pathologies presented on MRI. Automatic co-registration between 3D MSI/MRI is a computationally challenging process due to dimensional complexity, MSI data sparsity, lack of direct spatial-correspondences, and non-linear tissue deformation. Here, we present a new computational approach based on stochastic neighbor embedding to non-linearly align 3D MSI to MRI data, identify and reconstruct biologically-relevant molecular patterns in 3D, and fuse the MSI datacube to the MRI space. We demonstrate our method using multimodal high-spectral resolution MALDI 9.4 Tesla MSI and 7 Tesla *in vivo* MRI data, acquired from a patient-derived, xenograft mouse brain model of glioblastoma following administration of the EGFR inhibitor drug of Erlotinib. Results show the distribution of some identified molecular ions of the EGFR inhibitor erlotinib, a phosphatidylcholine lipid, and cholesterol which were reconstructed in 3D and mapped to the MRI space. The registration quality was evaluated on two normal mouse brains using the Dice coefficient for the regions of brainstem, hippocampus, and cortex. The method is generic and can therefore be applied to hyperspectral images from different mass spectrometers and integrated with other established *in vivo* imaging modalities such as computed tomography (CT) and positron emission tomography (PET).
+
+1. Introduction
+---------------
+
+Mass spectrometry imaging (MSI) is a technology that provides spatially-resolved distribution of a wide range of molecules directly from tissue samples in a label free manner[1](#R1). Based on the MSI sample preparation, images from different molecular classes can be acquired such as biomolecules (proteins, lipids, peptides, and metabolites)[2](#R2), as well as administered drugs. This makes MSI a promising discovery tool for application in many areas such as tumor heterogeneity[3](#R3), drug discovery[4](#R4), and neurological disorders[5](#R5),[6](#R6). In a typical MSI acquisition a thin tissue section is raster scanned at a pre-defined spatial resolution grid in which each point (i.e. pixel) is subjected to desorption and ionization of tissue material releasing molecular ions. Measurement of these ions based on their physical property of mass-to-charge ratio (*m/z*) produces a mass spectrum at each analyzed pixel. Peaks from each mass spectrum reflect the relative abundance of different ions. Matrix-assisted laser desorption ionization Fourier transform ion cyclotron resonance (MALDI FT-ICR)[7](#R7) and desorption electrospray ionization (DESI)[8](#R8) are two ionization methods used for mass spectrometry imaging that have attracted interest in many pre-clinical studies[9](#R9),[10](#R10) and that hold potential for clinical applications[3](#R3),[11](#R11),[12](#R12).
+
+Recent progress in imaging technology has enabled the acquisition of 3D MSI in a reasonable time frame[13](#R13). Generally, 3D MSI data is obtained through 2D MSI acquisition of sequential tissue sections[14](#R14). A 2D MSI experiment analyzes a tissue section and yields a hyperspectral image, i.e. a datacube of dimensions (*x, y*; *k*) such that *x* and *y* dimensions show spatial location of the spectral peaks and the *k* dimension represents *m/z* features. Repeating this process for several successive tissue sections results in multiple 2D MSI datacubes that can be co-registered and stacked together to form a 3D MSI dataset. Therefore, a 3D MSI dataset represents hyperspectral volume of dimensions (*x, y, z*; *k*) where *x*, *y* and *z* dimensions represent voxel spatial location and the *k* dimension represents *m/z* features.
+
+A successful reconstruction of 3D hyperspectral volume requires those sequential 2D MSI data sets to be well aligned. The chemicals and manual tissue handling involved in MSI tissue preparation impose local deformations on the tissue section (i.e. non-linear distortions such as shrinkage). To date the reconstruction of 3D MSI data is generally restricted to a linear registration process that captures global deformations such as translation and rotation[15](#R15)–[17](#R17). Capturing global deformations can be considered an initial step to map the multiple 2D MSI datacubes into a common coordinate space. However, this step alone is insufficient to accurately construct 3D molecular maps. Ideally, the linear registration step should be followed by a non-linear (i.e. known also as non-rigid/elastic) registration process to enable the capture of local deformations to achieve a more accurate reconstruction.
+
+3D MSI data are collected from individual 2D sample sections that were originally dissected from a tissue volume. In the presence of local deformations those dissected tissue sections lose their inter-spatial structural integrity that might hinder reconstructing them back into their original 3D shape[18](#R18). Mainly, the absence of geometrical constraints on the non-linear transformation model can lead to non-orthogonal structures being unrealistically warped into orthogonal structures on the reference template, a result known as “banana-into-cylinder” problem[19](#R19). A blockface image or an *in vivo* imaging modality such as magnetic resonance imaging (MRI) provide a reference of the original tissue shape and thus can impose constraints on the transformation model to preserve the original geometrical volume entity while reconstructing the 3D molecular maps. The blockface approach is, however, more laborious and biologically and clinically less informative when integrated with MSI data compared to non-invasive *in vivo* imaging approaches such as MRI.
+
+Multi-modal data integration between *in vivo* MRI and MSI has attracted interest and shown promise for addressing some complex biomedical questions[17](#R17). This process would enable linking the anatomical structures provided by MRI with underlying molecular information provided by MSI. A framework providing seamless MSI/MRI integration could benefit surgical guidance[20](#R20),[21](#R21), enable molecular biomarker identification[3](#R3),[22](#R22)–[24](#R24), and the study of drug distribution[25](#R25).
+
+Automatic registration of 3D MSI/MRI data is a challenging process; different dimensional complexities cause one-to-many mapping issues (hyperspectral vs. anatomical images) with differences in information contents limiting the establishment of spatial correspondences. This task has previously been addressed by using a further imaging modality to act as an intermediate reference to link 3D molecular maps to MRI[16](#R16),[17](#R17),[26](#R26). For example, Sinha *et al*[17](#R17) used a blockface image while Oetjen *et al* used an optical image as an intermediate reference image[16](#R16). In such approaches, the 3D MSI data was initially reconstructed by linear registration to an intermediate image and then mapped to the MRI space using a linear transformation matrix that was previously computed by aligning the intermediate image to MRI data.
+
+In recent years, significant progress has been made in the automation of a non-linear registration process between 2D MSI and histology data. Abdelmoula *et al*[27](#R27) introduced the concept of using spatial organization of low dimensional spectral representation to overcome dimensional complexity, and thus enable direct non-linear alignment of 2D MSI/histology. In this approach, the dimensionality reduction method of t-distributed stochastic neighbor embedding (t-SNE)[28](#R28),[29](#R29) was used to non-linearly map the high dimensional mass spectra into a lower dimensional representation in 3D space. Those lower dimensional features were then spatially arranged to form a t-SNE image that was found to be structurally informative, revealing molecularly distinct regions. Those distinct regions could then be treated as landmarks to guide the registration and thus establish spatial correspondences with the other anatomical-based imaging modality. Verbeek *et al* has recently adopted the same concept, but based on principal component analysis (PCA), to align 2D MSI to MRI data[23](#R23).
+
+Identification of informative 3D molecular patterns, which may hold biological value, and cross-correlating them with MRI data is a natural step following a successful co-registration process. The large size of 3D MSI data, and more specifically ultra-high mass resolution data provided by MALDI Fourier transform ion cyclotron resonance mass spectrometry imaging (MALDI FT-ICR MSI)[1](#R1), which may contain up to millions of mass spectra each of which has thousands of *m/z* features, poses computational challenges for spectral feature learning and identification of molecular patterns[15](#R15). Recently, Abdelmoula *et al* presented an efficient computational method based on hierarchical stochastic neighbor embedding (HSNE)[30](#R30) to analyze 3D MSI data and identify multi-scale molecular patterns with manageable computational complexities[31](#R31). HSNE is a scalable extension of t-SNE used for unsupervised non-linear dimensionality reduction of large and complex datasets[32](#R32), and it is applied here to identify molecular patterns from the 3D MALDI MSI data and fuse it to the MRI.
+
+We introduce an automatic non-linear image registration method to directly integrate 3D MSI datasets with *in vivo* MRI without using an intermediate imaging modality. Our computational pipeline is also able to identify and reconstruct biologically-relevant molecular patterns in 3D, and fuse the MSI datacube to the MRI space. We demonstrate a biological application of our method using multimodal high-spectral resolution MALDI 9.4 Tesla MSI and 7 Tesla in vivo MRI data, acquired from a patient-derived xenograft (PDX) mouse brain model of glioblastoma (GBM39) following administration of the EGFR inhibitor drug of Erlotinib. The registration quality was evaluated on two normal mouse brains using the Dice coefficient. While it is applied in this paper to MSI and MRI, the proposed automatic alignment method is independent of the imaging technology and can be applied to integrate different in vivo imaging modalities (X-ray, computed tomography, PET-CT.) with hyperspectral biomolecular imaging modalities equipped with different mass spectrometers and different ionization sources.
+
+2. Materials and Methods:
+-------------------------
+
+Intracranial xenograft model of GBM39 was established in 6–8 week old female Athymic Nude mouse (Harlan Sprague Dawley Athymic Nude-Foxn1nu mouse) ordered from Envigo (Indianapolis, IN) as previously described[33](#R33). The mouse received a single dose of 100 mg/kg erlotinib via oral gavage in a 0.5% methocellulose solution, and the brain was scanned by MRI. Two hours post drug administration the treated mouse was euthanized by cervical dislocation following CO2 inhalation. The brain was then harvested, flash-frozen in consecutive three second dips in liquid nitrogen, and stored at −80⁰ C for a week until imaging using a MALDI 9.4 Tesla FT-ICR mass spectrometer. Two healthy and untreated Black6 mice (Harlan Sprague Dawley C57BL/6 mice) were processed in the same manner for MRI and scanned using MALDI- TOF/TOF mass spectrometer. The protocol was reviewed and approved by the Brigham and Women’s Hospital Center for Comparative Medicine Institutional Animal Care and Use Committee.
+
+### 2.1. Magnetic resonance imaging:
+
+MR images were acquired with a Bruker BioSpec® 70/20 USR 7T MRI scanner, using an 86 mm transmit volume coil and a 2 cm surface receiving coil. Standardized pulse sequences of T1 pre-Gadolinium, T1 post-Gadolinium and T2-RARE (Rapid Imaging with Refocused Echoes) were applied. The MR slice thickness was 600 μm and the in-plane spatial resolution was 60 μm. MR images were first pre-processed through skull stripping to exclude non-brain tissues such as bone and muscle. Skull stripping was performed semi-automatically using morphological operations and region growing[34](#R34). The spatial correspondence between the MR image and its associated MSI datacube was visually determined by comparing anatomical landmarks (hippocampus, ventricles, and tumor location/shape) in both the MR image and the hematoxylin and eosin (H&E) stained tissue image that was successive to each MSI tissue section.
+
+### 2.2. MALDI mass spectrometry imaging:
+
+Mass spectrometry imaging of the GBM39 samples was performed using a Matrix Assisted Laser Desorption Ionization (MALDI) ionization source coupled to a 9.4 Tesla SolariX XR FT-ICR mass spectrometer (Bruker Daltonics, Billerica, MA) for high spectral mass resolution. And mass spectrometry imaging of the healthy mice brains was performed using a Rapiflex (Bruker Daltonics, Billerica, MA), Matrix Assisted Laser Desorption Ionization (MALDI)-TOF/TOF mass spectrometer. Detailed information on MALDI MSI acquisition process is given in the Supplementary Materials and Methods. Eventually, the spectra were pre-processed using the software SCiLS 2019a (Bruker Daltonics, Bremen, Germany) for peak picking and exported to the standardized format of imzML for further analysis[35](#R35),[36](#R36).
+
+### 2.3. t-SNE maps of 3D MSI data:
+
+The 3D MSI dataset can be mathematically formatted as a high dimensional array Mx×y×k×z where xandy represent the in-plane spatial dimensions of the hyperspectral data with *k* dimensions of *m/z* features measured at the zth tissue section. For simplicity, this hyper-dimensional matrix M can be re-arranged in a vectorized format Xz(nz)∈ℝk; where X is a set k-dimensional vectors each of which holds nz high dimensional data points (i.e. spectra) for the zth tissue section. For example, the 2D MSI datacube from the first tissue section (i.e. z=1) is unfolded into X1(n1)={x1,x2,…,xn1} where xi represents a total-ion-count (TIC) normalized spectrum[37](#R37). Mathematically, we aim at mapping the high dimensional data X into a lower dimensional representation Y as such, Xz(nz)∈ℝk→Yz(nz)∈ℝ3.The dimensionality reduction method of t-SNE was used to non-linearly map the hyperspectral datapoints into a 3D space (embedding space)[29](#R29).
+
+The t-SNE algorithm aims at optimizing the cost fucntion , given in [equation (1)](#FD1), using stochastic gradient descent to minimize the of the Kullback-Leibler (KL) divergence[38](#R38) between two joint probability distributions P and Q of high and low dimensional data points, respectively. The joint probability pij was computed to model the pairwise similarities between high dimensional data points xi and xj using a Gaussian distribution given in [equation (2)](#FD2), whereas qij was computed to model the pairwise similarities of their matched points yi and yi in the low dimensional space using a Student’s t-distribution given in [equation (3)](#FD3).
+
+|  |  |
+| --- | --- |
+| KL(P,Q)=∑i∑jpijlogpijqij, | (1) |
+
+|  |  |
+| --- | --- |
+| pij=exp−(∥xi−xj∥22σ2)∑r≠lexp−(∥xr−xl∥22σ2) | (2) |
+
+|  |  |
+| --- | --- |
+| qij=(1+∥yi−yj∥2)−1∑r≠l(1+∥yr−yl∥2)−1 | (3) |
+
+Of note, we have parametrized the high dimensional data vector Xz(nz) based on tissue location, z, due to the t-SNE computational considerations, and thus a low dimensional embedding is separately computed at different *z* locations for each 2D MSI datacube. The hallmark of the t-SNE is its ability to preserve the local distances (i.e. molecular structures) of the high dimensional data in a low dimensional representation. This means similar data points that are located near each other in the high dimensional space will be projected close to each other in a low dimensional representation, whereas dissimilar high dimensional data points will be projected far apart. In addition, t-SNE proposes a solution for the common dimensionality reduction issue known as the “crowding problem” which hinders faithful representation of high dimensional data points in the embedding space[28](#R28). Eventually, the separation distances between distinct data points in the t-SNE scatter space translate into different intensity levels when they are spatially-mapped to form a t-SNE image and thus show molecularly distinct regions[27](#R27). The t-SNE image was colored using the perceptually linear color system L\*a\*b\* as such each of the t-SNE features was fed into a separate color channel[39](#R39).
+
+### 2.3. 3D MSI-MRI non-linear image registration:
+
+Image registration is typically performed between two images, namely: fixed image If and moving image Im. The moving image, in this case a t-SNE image, is warped to be spatially aligned with the fixed image, the MR image. The proposed registration scheme is presented in [Figure 1](#F1). We have based our approach on the parametric image registration framework proposed by the insight toolkit (ITK)[40](#R40) and implemented using the publicly available toolbox elastix[41](#R41). Computationally, image registration is formulated as an optimization problem, given in [equation (4)](#FD4), which determines the transformation parameters µ that minimize the cost function C with respect to the transformation model T.
+
+#### Figure 1.
+
+![Figure 1.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d1d/6691508/14dc19ca6519/nihms-1035893-f0001.jpg)
+
+[Open in a new tab](figure/F1/)
+
+Proposed framework for automatic integration of 3D MSI and MRI: a) 3D MSI datset consists of a set of sequential 2D MSI datacubes each of which holds hundreds of m/z ion images. b) t-SNE images simplify the dimensional complexity of each 2D MSI datacube in a single image representation. The color of the t-SNE images is arbitrarily chosen to visualize spectrally differentiated regions that created edge structures to guide the multi-modal registration. The 3D MSI-MRI image registration was implemented in a slice-to-slice fashion between the t-SNE and MR images as illustarted in b and c. Panels (d-f) shows simple visualization of inter-slice deformations of the MSI tissue sections before and after non-linear registration with their corresponding MR slices. MRI provides a volumetric reference to preserve the original tissue shape while non-linearly warping the 3D MSI data. The binary representation is for illustrative purposes, but the registration process took image contents in considerations.
+
+|  |  |
+| --- | --- |
+| μ^z=arg minμzC(Ifz,Imz;Tμz) | (4) |
+
+Parameters of [equation (4)](#FD4) were all parametrized based on the tissue location z because we have performed a series of 2D image registration in slice-to-slice fashion between the t-SNE and MR images, as shown in [Figure 1](#F1). MR slice correspondences to our experimental MSI tissue sections were visually identified based on knowledge of sampling locations and acquisition settings. The registration process was initialized using affine transformation to compute the global deformation parameters (translations, rotation, scaling, and shearing), and followed by increasing the deformations degree-of-freedom to model the local deformations using the cubic BSpline transform. The cost function of mutual information was used as a similarity measure to assess the multi-modal registration quality[42](#R42). The non-linear registration was implemented in a multi-resolution manner, in which 4 levels of Gaussian smoothing pyramids were used. Such a multi-resolution scheme is used to speed up the optimization convergence[43](#R43). Eventually, the computed transformation parameters were applied to each *m/z* image in the corresponding MSI datacube to spatially align it with the associated MR image.
+
+It should be noted that capturing local deformations depends on the control point spacing of the BSpline transformation model[44](#R44). One control point spacing grid is usually insufficient to capture local deformations across multi-scale structures. For example, very large distances would focus on modeling deformations of big structures at the expense of smaller structures, whereas very small distances might lead to texture distortions. Therefore, the proposed multi-resolution scheme was equipped with different BSpline control point spacing as such it was empirically set to 80 pixels at the coarsest level and gradually decreased by a factor of 2 across the different resolution levels.
+
+### 2.4. 3D MSI data segmentation using HSNE:
+
+We applied hierarchical stochastic neighbor embedding (HSNE)[30](#R30) to concurrently analyze the large data array, Xn×k, that encompasses the entire 3D MSI dataset, where n is the number of spectra and k is number of *m/z* features. HSNE enables visualizing multi-scale 2D non-linear embeddings of the high dimensional data. The visualization concept of the HSNE is based on the concept “overview first, details on demand” in which dominant structures are first identified at the coarser embedding level, and then a more detailed embedding can be reconstructed for a selected structure from the previous embedding level.
+
+The hierarchical nature of HSNE means that the original high dimensional data points are represented, across different scales, by parental points called landmarks. Briefly, the set of landmarks at scale s is denoted by Ls and it is a subset of landmarks at the previous finer scale Ls−1;
+L1 refers to a set of landmarks at the finest scale which represent the original input data points. A typical application of the HSNE encounters two main phases, namely: construction and exploration. In the construction phase the low dimensional embedding is computed based on the pairwise similarities of those automatically selected high dimensional landmarks. Landmarks that are similar in high dimensional space will be projected close to each other, whereas dissimilar ones will be projected further away. In the exploration phase, densely distributed landmarks in the embedding space were manually selected to get Lcs, which is a set of landmarks that form a cluster c at level s. The selected HSNE cluster, Lcs, assigns a probability for each of the high dimensional datapoints based on their likelihood of being represented within that cluster. A spatial mapping of those datapoints, which were held within an HSNE cluster, would reveal a region of interest of a 3D molecular structure. The Pearson correlation coefficient was calculated between an HSNE cluster and MSI datacube to find co-localized *m/z* ion features within that HSNE cluster. For more information about HSNE we refer the reader to Pezzotti *et al*[30](#R30).
+
+3. Results:
+-----------
+
+### 3.1. Spatially-mapped t-SNE for MSI-MRI integration
+
+We have proposed an automatic method for direct multi-modal non-linear alignment of 3D MSI and MRI data. The proposed concept, as illustrated in [Figure 1](#F1), is based on simplifying the dimensional complexity of the MSI data to extract structural features common to the two modalities and thus can establish spatial correspondence; enabling one-to-one transformation mapping using a parametric image registration algorithm. The dimensionality reduction method of t-SNE was used to compute a non-linear mapping of the high dimensional mass spectra into a lower dimensional representation, in 3D space. Spatial organization of those reduced features resulted in the formation of a t-SNE image that revealed structural information of spectrally distinct regions. Each hyperspectral image (datacube) of the 2D MSI dataset is represented by a single, t-SNE image, which was used as a moving image in the image registration process. The 3D MSI/MRI alignment problem was approximated and implemented using a series of sequential 2D alignment in slice-to-slice fashion between the t-SNE and MR images, as illustrated in [Figure 1](#F1). Image registration computes a transformation matrix to non-linearly warp the moving image which becomes spatially aligned with the corresponding MR slice with an overall running time of about 70 seconds per each 2D MSI/MRI dataset. Eventually, that computed transformation matrix was used to map each *m/z* image in the MSI datacube to its corresponding MR slice within less than 4 seconds. [Supplementary Figures S1](#SD1). and [S2](#SD1) show original t-SNE images of 3D MALDI MSI data from two normal mice brains. Each t-SNE image was warped and fused with its corresponding MR image after the linear and non-linear registration. The alignment quality has significantly been improved after modeling the non-linear deformations using the cubic BSpline transformation.
+
+The tissue geometrical reference provided by MRI was used to impose constraints on the non-linear transformation model, allowing smooth and non-orthogonal (i.e. curved) transitions between the slices of the 3D ion image for accurate reconstruction ([Figure 1.d](#F1)-[f](#F1)). The non-linearly deformed tissues were stacked together to form a volumetric shape that looks consistent with the original tissue shape as depicted by MRI. [Figure 1.e](#F1) shows clearly natural curvature transitions between slices that were otherwise highly difficult to preserve without those deformation constraints.
+
+### 3.2. Integrated molecular and anatomical phenotypes in a normal brain
+
+Multi-modal integration of 3D MSI and MRI data has enabled fusion of multi-scale data at the molecular and organ levels, respectively. [Figure 2](#F2) shows the distribution of two ion features at *m/z* 864.5 ± 0.1 and *m/z* 840.5 ± 0.1 that were non-linearly deformed and overlaid atop of T2-RARE MR volumetric image within the region of interest in the normal brain of the first mouse. The spatial distributions of these two ions reveal co-localization with distinct MR anatomical regions. Specifically, the distribution of *m/z* 864.5 is highly present in the corpus callosum and brainstem, whereas *m/z* 840.5 is elevated in the hippocampus. The 3D reconstruction of the aligned ion image at *m/z* 864.5 is presented as a rendered volume using ImageJ[45](#R45) and the 3D ion image at *m/z* 840.5 was rendered and fused with the MR volumetric image, see [Figure 2](#F2). The volume rendering of these two *m/z* images show natural curvatures that resemble the original tissue shape. [Supplementary Figure S3](#SD1) shows two ion features at *m/z* 840.5 ± 0.1 and *m/z* 868.5 ± 0.1 from a second normal brain that were reconstructed in 3D and fused with the associated T2-RARE MR image. This MSI-MRI fusion also confirms accurate co-localization of these two ion signatures with the MR anatomical regions of striatum, corpus callosum, and cortex.
+
+#### Figure 2.
+
+![Figure 2.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d1d/6691508/c7bc6dfd52de/nihms-1035893-f0002.jpg)
+
+[Open in a new tab](figure/F2/)
+
+Multi-modal integration of MSI and MRI data of normal mouse brain: 3D distribution of two ion features at m/z 864.5 ± 0.1 and m/z 840.5 ± 0.1 that were non-linearly deformed and overlaid atop of T2-RARE MR volumetric image. The upper row shows the distribution of m/z 864.5 is highly expressed and co-localized with the MRI anatomical regions of Corpus Callosum and Brainstem. Contrary, the bottom row shows high expression of m/z 840.5 in the Cortex and Hippocampus. The volume rendering of these two ions, in the right column, reveals natural curvatures that resemble the original tissue shape.
+
+### 3.3. Drug distribution volume fused with MRI in a PDX glioblastoma model
+
+The 3D reconstruction of the distribution of the EGFR inhibitor erlotinib in the patient-derived xenograft mouse brain model of glioblastoma (GBM39), at *m/z* 394.1757 ± 0.001, is presented in [Figure 3.a](#F3). An integration between this ion distribution and the T2-RARE MR volumetric image is given in [Figure 3.b](#F3) as an overlay of rendered volumes that was visualized using ImageJ[45](#R45) (see Supplementary Movie 1). This integration reveals elevated intensity of the drug in the tumor region compared to the normal brain regions, as shown in [Figure. 3.c](#F3). A major advantage of such 3D MSI/MRI integration is to visualize and assess the drug distribution throughout the entire tissue volume.
+
+#### Figure 3.
+
+![Figure 3.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d1d/6691508/575e4faf7b41/nihms-1035893-f0003.jpg)
+
+[Open in a new tab](figure/F3/)
+
+Multi-modal integration of MSI and MRI data of PDX glioblastoma mouse brain model GBM39: (a) non-linear 3D reconstruction of ion feature at m/z 394.1757 (erlotinib) that are highly expressed and localized in the tumor region. This ion feature was volume rendered and overlaid atop of T2-RARE MR volumetric image (b). Coronal cross sections show the original anatomical structures of T2-RARE MR image within the region of interest before (c) and after (d) fusing with drug molecule.
+
+### 3.4. Identification of 3D molecular patterns and integration with MRI
+
+The hierarchical stochastic neighbor embedding (HSNE) is a scalable version of t-SNE and it enables analysis of large dataset such as 3D MSI data[30](#R30),[31](#R31). The aligned 3D MALDI MSI datacube of the normal mouse brain was analyzed using the HSNE algorithm which identified molecular patterns as shown in [Figure 4](#F4). The HSNE automatically constructed 3 embedding levels based on the 3D MSI data distribution in the high dimensional space. The coarsest embedding level L3, see [Figure 4](#F4), reveals three dominant structures based on their molecular similarities; forming densely distributed landmarks for different HSNE clusters as given in the embedding scatter plot. A set of landmarks that form an HSNE cluster was manually delineated and their spatial distribution was constructed to form an HSNE spatial cluster. The HSNE spatial cluster assigns a probability value for each voxel (i.e. spectrum) to estimate the likelihood of being represented by that selected HSNE cluster. The HSNE spatial clusters at the overview level of L3 reveals structures for sparse background, noise background, and foreground (tissue). A more detailed embedding of the foreground structure at L3 was computed and constructed at the subsequent finer level L2 in which it depicts molecular patterns that form the following structures: 1) lateral ventricles, 2) corpus callosum and brainstem, 3) third ventricle, 4) cortex, 5) hippocampus, and 6) tissue edges and holes. These anatomical-like molecular structures were integrated to constitute a 3D composite image that were rendered ([Figure 4.b](#F4)) and fused with the T2-RARE MR image ([Figure 4.d](#F4)). These molecular patterns reconcile the MR anatomical structures ([Figure 4.c](#F4)), and their overlay on the MR image visually confirms high accuracy of the non-linear registration at distinct anatomical regions ([Figure 4.d](#F4)).
+
+#### Figure 4.
+
+![Figure 4.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d1d/6691508/60f9ce0362a7/nihms-1035893-f0004.jpg)
+
+[Open in a new tab](figure/F4/)
+
+Hierarchical stochastic neighbor embedding (HSNE) analysis of 3D MSI data from normal brain reveals multi-scale spectral patterns that were fused to the MR volumetric image to visualize the registration quality. (a) The overview embedding separates tissue foreground from various background noise, and the detailed embedding only on the tissue structure reveals distinct molecular patterns that agree with MR anatomical structures (c). The HSNE molecular patterns were volume rendered (b) and fused atop of T2-RARE MR image (d) and the zoomed-in images visualize high registration quality.
+
+### 3.5. 3D molecular patterns in PDX model integrated with MRI
+
+The aligned 3D MALDI MSI datacube of the GBM39 brain model was analyzed using HSNE and the identified molecular structures are shown in [Figure 5](#F5). The HSNE algorithm automatically constructed 3 embedding levels based on the 3D MSI data distribution in the high dimensional space. The HSNE spatial clusters at the overview level of L3 reveals structures for background and foreground (normal and tumor). A more detailed embedding of the foreground structure at L3 was computed and constructed at L2 in which it depicts finer spatial structures for both tumor and normal regions and identifies noise-related structures as well (noise and tissue outer edge). The 3D reconstruction of the segmented tumor and normal regions are shown in [Figure 5.b](#F5) as red and green clusters, respectively. These two clusters were overlaid on the MRI volumetric data; leading to an integrated visualization of the tissue anatomy and the molecular-based segmented structures, [Figure 5.c](#F5) and [5.d](#F5). Simplifying the dimensional complexities of the 3D MSI data using HSNE will allow building models of molecular distributions as they relate to MRI parameters.
+
+#### Figure 5.
+
+![Figure 5.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d1d/6691508/8a6af30fa5a4/nihms-1035893-f0005.jpg)
+
+[Open in a new tab](figure/F5/)
+
+Hierarchical stochastic neighbor embedding (HSNE) identifies spectral patterns associated with tumor and normal tissue types in the GBM39 mouse brain model. The overview embedding shows the major identified structures, whereas a more detailed embedding at level L2 depicts finer segmented structures of both tumor and normal tissues. Spectral-based segmentation of tumor (red) and normal (green) structures using HSNE were volumetric rendered (b) and overlaid atop of T2-RARE MRI (c) and (d).
+
+### 3.6. Tumor specific molecule mapped to MRI:
+
+Co-localized *m/z* ion features within each of the HSNE clusters were identified by calculating the Pearson’s correlation between the selected HSNE cluster and the spectral information of the GBM39 model. The highly co-localized *m/z* features are expected to have higher correlation values. The distributions of the spectral correlation within each of the HSNE clusters of normal and tumor are shown in the [Supplementary Figure S4](#SD1). It was found that *m/z* 369.3512 ± 0.001 and *m/z* 744.4946 ± 0.001 were highly specific to the normal and tumor HSNE clusters with correlation values of 0.9427 and 0.9387 respectively. The 3D reconstructions of these two ions and their integration with T2-RARE MR volumetric image are shown in [Supplementary Figures S5](#SD1) and [S6](#SD1). Identities of these two ions were proposed by searching accurate mass on the Human Metabolome Database (HMDB)[46](#R46). Ions with *m/z* 744.4946 were tentatively assigned as the [M+K]+ adduct of phosphatidylcholine: PC(30:0), associated with a Δppm of 0.81. Ions with *m/z* 369.3512 were tentatively assigned as the [M-H2O+H]+ species of cholesterol, with Δppm = 2.7. The drug signal at *m/z* 394.1757 ± 0.001 was found highly correlated with the HSNE tumor cluster with Pearson correlation coefficient of 0.8098.
+
+### 3.7. MSI data integrated with multiparametric MRI:
+
+The proposed registration method enables the integration of MSI data in an MRI volume independent of the MR sequence. In this work, an *in vivo* MRI was obtained using different pulse sequences (such as T1 pre-contrast, T1 post-contrast, and T2-RARE). Generally, the resulting *in vivo* MR images created using different sequences are either in the same orientation or suffer from global deformations that could possibly arise during handling of the scanned subject (rotation/translations). Those globally deformed MR images could easily be corrected using rigid transform, and thus multiple MR images from various pulse sequences become spatially aligned with each other. Eventually, the previously aligned MSI/MRI data can now be propagated to different sequences of MR images. [Supplementary Figures S7](#SD1) and [S8](#SD1) show the ion distribution of m/z 369.3512 ± 0.001, *m/z* 394.1757 ± 0.001, and *m/z* 744.4946 ± 0.001 overlaid atop of the T1 pre-contrast and T1 post-contrast 3D MR image, respectively.
+
+4. Discussion:
+--------------
+
+We opted to approximate the 3D MSI/MRI alignment problem using a series of sequential 2D alignment processes over existing algorithms for 3D image registration[41](#R41),[47](#R47) to overcome the sparsity of our 3D moving image. While each MRI plane is 600 µm, the thickness of each MSI tissue section is only 10 µm. The reconstruction of a 3D volume from a 10 µm image slice every 600 µm significantly suffers from a lack of reference, but the initial 2D alignment to each MRI plane provided the 3D reference to more accurately reconstruct the 3D MSI volume. This is in agreement with previous work that found it more efficient to perform slice-to-slice non-linear registration for sparse volumetric histology reconstruction[18](#R18). This approach initially requires establishment of slice correspondences with the MRI volume, which we performed visually based on prior knowledge of sampling locations and acquisition settings. Nevertheless, the slice correspondences could be established automatically through optimizing a pairwise similarity measure between each slice in the moving image and the MRI slices[18](#R18). For example, this similarity measure could be based on comparable geometrical features[48](#R48) or using a statistical measure such as mutual information[49](#R49), but first after capturing global distortions.
+
+The proposed alignment approach assumes a mostly orthogonal tissue sectioning was performed using the microtome. From a computational perspective, the literature has addressed alignment of oblique sections, also known as “out-of-plane”, through slice-to-volume registration[50](#R50),[51](#R51). Such approaches though, are typically restricted to radiology-based imaging modalities, and not imaging microscopy, in which the slice represents a projective image (e.g. an X-ray image) that typically has spatial correspondences with the volumetric image. Such approaches have not been adopted for direct histology-slice-to-MRI volume registration because the histological slice is not a projective image. The alignment of an oblique histological image to an MR image is a computationally challenging problem and it would need extra information to provide reference such as that can be provided by an intermediate ex vivo modality to acquire a blockface image[52](#R52). Moreover, from a biological perspective the approach could induce artifacts by presenting in-plane biochemical information originating from different 3D anatomical locations. This should be avoided to decrease the likelihood of misleading interpretations especially in applications that need to compare biomolecular signatures at different anatomical entities within the same tissue[5](#R5).
+
+Validation of registration results, particularly in the medical and biomedical imaging area, is an active research topic especially in non-linear registration[18](#R18) that was described as important two decades ago by Maintz and Viergever[47](#R47). Recently, it has even been classified as more urgent by Viergever and co-workers who have presented retrospective assessment on image registration developments over the last two decades[53](#R53). Validation techniques vary from qualitative assessment[48](#R48),[54](#R54),[55](#R55) to quantitative assessment[56](#R56)–[58](#R58). In this work we have adopted both quantitative and qualitative assessment approaches and our results were visually examined by experts in MSI. The current quantitative assessment approaches would generally rely on measuring the Euclidean distances between common landmarks or measuring the overlap between segmented structures in the two imaging modalities. We think such current quantitative approaches are not necessarily precise to describe the registration quality between spatially-resolved omics data (e.g., MSI data) and anatomical images (e.g., MRI), mainly because of the observer variability in segmenting common structures in complementary modalities that can even be more challenging to identify especially in presence of certain abnormalities such as the presence of tumor. For example, [Supplementary Figure S9](#SD1). shows the Dice similarity coefficient between the two segmented structures from the GBM39 mouse brain model, namely: the T1 post-contrast MRI tumor region and the HSNE spatially-mapped cluster of the molecularly-based segmented tumor. The Dice coefficient is a similarity metric that measures the overlap between two segmented images; a Dice coefficient of one means a complete overlapping whereas zero means there is no overlap[59](#R59) . The mean Dice coefficient was 0.7218±0.1992 but might not necessarily be representative of the registration quality. The T1 post-contrast image segments the tumor based on gadolinium contrast enhancement that highlights the tumor’s aberrant vasculature, while the HSNE segments the tumor based on molecular characteristics of the tissue. In this application, HSNE images provide complementary information that cannot be fully reconciled to evaluate registration accuracy, suggesting differences in tumor presentation on contrast enhanced MRI and tumor distribution at the molecular level into tissue. The registration accuracy of the method itself was then evaluated using healthy and untreated mouse brains where we have identified molecular patterns that more closely reconcile with the MRI anatomy. [Figure 6](#F6) shows the distribution of Dice coefficient in three main anatomical regions of one healthy animal with overall values of 0.8935±0.0079,
+0.7630±0.0619, and 0.8452±0.0237 in the regions of brainstem, hippocampus, and cortex, respectively. The Dice coefficient of a second healthy animal was 0.8996±0.0243,
+0.7815±0.0443, and 0.8501±0.0296 in the regions of brainstem, hippocampus, and cortex, respectively. The overlapping of these three anatomical structures in both modalities is shown in [Supplementary Figures S10](#SD1) and [S11](#SD1).
+
+### Figure 6.
+
+![Figure 6.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2d1d/6691508/24632b248eb0/nihms-1035893-f0006.jpg)
+
+[Open in a new tab](figure/F6/)
+
+Evaluation of the registration quality using the Dice metric in three main anatomical regions for two healthy and untreated mouse brains.
+
+It is worth noting that the far-right column of [Supplementary Figure S9](#SD1) shows the lowest Dice coefficient in which the hyper-intensity region revealed in the T1 post-contrast MR image is much larger than that depicted by the tumor-colocalized molecule. The corresponding high-resolution H&E stained histological images are shown in [Supplementary Figure S12](#SD1), in which both the tumor location and morphology are faithfully represented. The MSI data were automatically aligned to the histological images by the t-SNE based non-linear alignment using the registration parameters previously described by Abdelmoula *et al*[27](#R27). In concordance with histology, the distribution of the tumor-based molecular ion at *m/z* 744.4946 was mapped to the histology-based tumor region, as shown [Supplementary Figure S12.c](#SD1). The bottom-right image in [Supplementary Figure S12.c](#SD1). shows the tumor region is located near the cortical layer, whereas its counterpart T1 post-contrast MR image in [Supplementary Figure S12.a](#SD1). reveals hyper-intensity region within the thalamus region. We have observed such discrepancy in a different study where the contrast agent diffused outside of the viable tumor region as evidenced by MSI of both molecules[60](#R60). Herein, the concordance of the HSNE identified tumor biomarker with the histological delineation of the tumor by H&E further support the MSI-MRI registration accuracy by validating the HSNE-based biomolecular delineation of the tumor despite the apparent misalignment, which warrants further biological investigation.
+
+Multi-modal integration between MSI and MRI data is a natural and possibly foundational step in paving the way to harvest benefits of interesting complementary information for building more robust models of tumor growth and/or response to treatment. An MRI voxel would then be associated with a high dimensional feature vector of molecular information, and a highly complex non-linear relationship is expected to govern this association. This would impose mathematical challenges to model MSI/MRI data relationships. Identifying meaningful molecular patterns prior to the mathematical modeling alleviates the complexity of dealing with original large 3D MSI dataset.
+
+5. Concluding Remarks:
+----------------------
+
+We have proposed an automatic method to non-linearly align hyperspectral molecular images of MSI with MRI. The method is easily generalizable to hyperspectral images from different mass spectrometers and it can be integrated with other established imaging modalities in radiology such as computed tomography (CT) and positron emission tomography (PET). Integration of such multi-modal imaging data would bridge the gaps between anatomical and biomolecular phenotypes for better understanding of various biological problems and paving the way for establishing predictive models between those modalities.
+
+Supplementary Material
+----------------------
+
+Supplementary Information
+
+[NIHMS1035893-supplement-Supplementary\_Information.pdf](/articles/instance/6691508/bin/NIHMS1035893-supplement-Supplementary_Information.pdf) (1.3MB, pdf)
+
+Acknowledgements
+----------------
+
+This work was funded by NIH U54 CA210180 MIT/Mayo Physical Science Oncology Center for Drug Distribution and Drug Efficacy in Brain Tumors, the Dana-Farber Cancer Institute PLGA Fund, and the Ferenc Jolesz National Centre for Image Guided Therapy at BWH (P41EB015896). ECR is in receipt of an NIH R25 (R25 CA-89017) Fellowship.
+
+References:
+-----------
+
+* (1).McDonnell LA; Heeren RM
+  Imaging Mass Spectrometry. Mass Spectrom Rev
+  2007, 26 (4), 606–643. [[DOI](https://doi.org/10.1002/mas.20124)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17471576/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mass%20Spectrom%20Rev&title=Imaging%20Mass%20Spectrometry&author=LA%20McDonnell&author=RM%20Heeren&volume=26&issue=4&publication_year=2007&pages=606-643&pmid=17471576&doi=10.1002/mas.20124&)]
+* (2).Caprioli RM; Farmer TB; Gile J
+  Molecular Imaging of Biological Samples: Localization of Peptides and Proteins Using MALDI-TOF MS. Anal Chem
+  1997, 69 (23), 4751–4760. [[DOI](https://doi.org/10.1021/ac970888i)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/9406525/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal%20Chem&title=Molecular%20Imaging%20of%20Biological%20Samples:%20Localization%20of%20Peptides%20and%20Proteins%20Using%20MALDI-TOF%20MS&author=RM%20Caprioli&author=TB%20Farmer&author=J%20Gile&volume=69&issue=23&publication_year=1997&pages=4751-4760&pmid=9406525&doi=10.1021/ac970888i&)]
+* (3).Abdelmoula WM; Balluff B; Englert S; Dijkstra J; Reinders MJT; Walch A; McDonnell LA; Lelieveldt BPF
+  Data-Driven Identification of Prognostic Tumor Subpopulations Using Spatially Mapped t-SNE of Mass Spectrometry Imaging Data. Proc. Natl. Acad. Sci. 2016, 113 (43), 12244–12249. [[DOI](https://doi.org/10.1073/pnas.1510227113)] [[PMC free article](/articles/PMC5087072/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27791011/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci&title=Data-Driven%20Identification%20of%20Prognostic%20Tumor%20Subpopulations%20Using%20Spatially%20Mapped%20t-SNE%20of%20Mass%20Spectrometry%20Imaging%20Data&author=WM%20Abdelmoula&author=B%20Balluff&author=S%20Englert&author=J%20Dijkstra&author=MJT%20Reinders&volume=113&issue=43&publication_year=2016&pages=12244-12249&pmid=27791011&doi=10.1073/pnas.1510227113&)]
+* (4).Rubakhin SS; Jurchen JC; Monroe EB; Sweedler JV
+  Imaging Mass Spectrometry : Fundamentals and Applications to Drug Discovery. Drug Dscovery Today
+  2005. [[DOI](https://doi.org/10.1016/S1359-6446(05)03458-6)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15970265/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Drug%20Dscovery%20Today&title=Imaging%20Mass%20Spectrometry%E2%80%AF:%20Fundamentals%20and%20Applications%20to%20Drug%20Discovery&author=SS%20Rubakhin&author=JC%20Jurchen&author=EB%20Monroe&author=JV%20Sweedler&publication_year=2005&pmid=15970265&doi=10.1016/S1359-6446(05)03458-6&)]
+* (5).Carreira RJ; Shyti R; Balluff B; Abdelmoula WM; van Heiningen SH; van Zeijl RJ; Dijkstra J; Ferrari MD; Tolner EA; McDonnell LA; et al.
+  Large-Scale Mass Spectrometry Imaging Investigation of Consequences of Cortical Spreading Depression in a Transgenic Mouse Model of Migraine. J Am Soc Mass Spectrom
+  2015. [[DOI](https://doi.org/10.1007/s13361-015-1136-8)] [[PMC free article](/articles/PMC4422864/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25877011/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Am%20Soc%20Mass%20Spectrom&title=Large-Scale%20Mass%20Spectrometry%20Imaging%20Investigation%20of%20Consequences%20of%20Cortical%20Spreading%20Depression%20in%20a%20Transgenic%20Mouse%20Model%20of%20Migraine&author=RJ%20Carreira&author=R%20Shyti&author=B%20Balluff&author=WM%20Abdelmoula&author=SH%20van%20Heiningen&publication_year=2015&pmid=25877011&doi=10.1007/s13361-015-1136-8&)]
+* (6).Stoeckli M; Knochenmuss R; McCombie G; Mueller D; Rohner T; Staab D; Wiederhold KH
+  MALDI MS Imaging of Amyloid. Methods in Enzymology. 2006, pp 94–106. [[DOI](https://doi.org/10.1016/S0076-6879(06)12007-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17046654/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Methods%20in%20Enzymology&title=MALDI%20MS%20Imaging%20of%20Amyloid&author=M%20Stoeckli&author=R%20Knochenmuss&author=G%20McCombie&author=D%20Mueller&author=T%20Rohner&publication_year=2006&pages=94-106&pmid=17046654&doi=10.1016/S0076-6879(06)12007-8&)]
+* (7).Karas M; Hillenkamp F
+  Laser Desorption Ionization of Proteins with Molecular Masses Exceeding 10,000 Daltons. Anal. Chem. 1988, 60 (20), 2299–2301. [[DOI](https://doi.org/10.1021/ac00171a028)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/3239801/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal.%20Chem&title=Laser%20Desorption%20Ionization%20of%20Proteins%20with%20Molecular%20Masses%20Exceeding%2010,000%20Daltons&author=M%20Karas&author=F%20Hillenkamp&volume=60&issue=20&publication_year=1988&pages=2299-2301&pmid=3239801&doi=10.1021/ac00171a028&)]
+* (8).Takáts Z; Wiseman JM; Gologan B; Cooks RG
+  Mass Spectrometry Sampling under Ambient Conditions with Desorption Electrospray Ionization. Science (80-. ). 2004, 306 (5695), 471–473. [[DOI](https://doi.org/10.1126/science.1104404)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15486296/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Science%20(80-.%20)&title=Mass%20Spectrometry%20Sampling%20under%20Ambient%20Conditions%20with%20Desorption%20Electrospray%20Ionization&author=Z%20Tak%C3%A1ts&author=JM%20Wiseman&author=B%20Gologan&author=RG%20Cooks&volume=306&issue=5695&publication_year=2004&pages=471-473&pmid=15486296&doi=10.1126/science.1104404&)]
+* (9).Patterson NH; Doonan RJ; Daskalopoulou SS; Dufresne M; Lenglet S; Montecucco F; Thomas A; Chaurand P
+  Three-Dimensional Imaging MS of Lipids in Atherosclerotic Plaques: Open-Source Methods for Reconstruction and Analysis. Proteomics
+  2016, 16 (11–12), 1642–1651. [[DOI](https://doi.org/10.1002/pmic.201500490)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26958804/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proteomics&title=Three-Dimensional%20Imaging%20MS%20of%20Lipids%20in%20Atherosclerotic%20Plaques:%20Open-Source%20Methods%20for%20Reconstruction%20and%20Analysis&author=NH%20Patterson&author=RJ%20Doonan&author=SS%20Daskalopoulou&author=M%20Dufresne&author=S%20Lenglet&volume=16&issue=11%E2%80%9312&publication_year=2016&pages=1642-1651&pmid=26958804&doi=10.1002/pmic.201500490&)]
+* (10).Hanrieder J; Phan NTN; Kurczy ME; Ewing AG
+  Imaging Mass Spectrometry in Neuroscience. ACS Chemical Neuroscience. 2013, pp 666–679. [[DOI](https://doi.org/10.1021/cn400053c)] [[PMC free article](/articles/PMC3656743/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23530951/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=ACS%20Chemical%20Neuroscience&title=Imaging%20Mass%20Spectrometry%20in%20Neuroscience&author=J%20Hanrieder&author=NTN%20Phan&author=ME%20Kurczy&author=AG%20Ewing&publication_year=2013&pages=666-679&pmid=23530951&doi=10.1021/cn400053c&)]
+* (11).Calligaris D; Norton I; Feldman DR; Ide JL; Dunn IF; Eberlin LS; Graham Cooks R; Jolesz FA; Golby AJ; Santagata S; et al.
+  Mass Spectrometry Imaging as a Tool for Surgical Decision-Making. J. Mass Spectrom. 2013, 48 (11), 1178–1187. [[DOI](https://doi.org/10.1002/jms.3295)] [[PMC free article](/articles/PMC3957233/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24259206/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Mass%20Spectrom&title=Mass%20Spectrometry%20Imaging%20as%20a%20Tool%20for%20Surgical%20Decision-Making&author=D%20Calligaris&author=I%20Norton&author=DR%20Feldman&author=JL%20Ide&author=IF%20Dunn&volume=48&issue=11&publication_year=2013&pages=1178-1187&pmid=24259206&doi=10.1002/jms.3295&)]
+* (12).Eberlin LS; Norton I; Orringer D; Dunn IF; Liu X; Ide JL; Jarmusch AK; Ligon KL; Jolesz FA; Golby AJ; et al.
+  Ambient Mass Spectrometry for the Intraoperative Molecular Diagnosis of Human Brain Tumors. Proc. Natl. Acad. Sci. U. S. A. 2013, 110 (5), 1611–1616. [[DOI](https://doi.org/10.1073/pnas.1215687110)] [[PMC free article](/articles/PMC3562800/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23300285/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci.%20U.%20S.%20A&title=Ambient%20Mass%20Spectrometry%20for%20the%20Intraoperative%20Molecular%20Diagnosis%20of%20Human%20Brain%20Tumors&author=LS%20Eberlin&author=I%20Norton&author=D%20Orringer&author=IF%20Dunn&author=X%20Liu&volume=110&issue=5&publication_year=2013&pages=1611-1616&pmid=23300285&doi=10.1073/pnas.1215687110&)]
+* (13).Spraggins JM; Rizzo DG; Moore JL; Noto MJ; Skaar EP; Caprioli RM
+  Next-Generation Technologies for Spatial Proteomics: Integrating Ultra-High Speed MALDI-TOF and High Mass Resolution MALDI FTICR Imaging Mass Spectrometry for Protein Analysis. Proteomics
+  2016. [[DOI](https://doi.org/10.1002/pmic.201600003)] [[PMC free article](/articles/PMC5117945/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27060368/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proteomics&title=Next-Generation%20Technologies%20for%20Spatial%20Proteomics:%20Integrating%20Ultra-High%20Speed%20MALDI-TOF%20and%20High%20Mass%20Resolution%20MALDI%20FTICR%20Imaging%20Mass%20Spectrometry%20for%20Protein%20Analysis&author=JM%20Spraggins&author=DG%20Rizzo&author=JL%20Moore&author=MJ%20Noto&author=EP%20Skaar&publication_year=2016&pmid=27060368&doi=10.1002/pmic.201600003&)]
+* (14).Seeley EH; Caprioli RM
+  3D Imaging by Mass Spectrometry: A New Frontier. Anal Chem
+  2012, 84 (5), 2105–2110. [[DOI](https://doi.org/10.1021/ac2032707)] [[PMC free article](/articles/PMC3296907/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22276611/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal%20Chem&title=3D%20Imaging%20by%20Mass%20Spectrometry:%20A%20New%20Frontier&author=EH%20Seeley&author=RM%20Caprioli&volume=84&issue=5&publication_year=2012&pages=2105-2110&pmid=22276611&doi=10.1021/ac2032707&)]
+* (15).Trede D; Schiffler S; Becker M; Wirtz S; Steinhorst K; Strehlow J; Aichler M; Kobarg JH; Oetjen J; Dyatlov A; et al.
+  Exploring Three-Dimensional Matrix-Assisted Laser Desorption/Ionization Imaging Mass Spectrometry Data: Three-Dimensional Spatial Segmentation of Mouse Kidney. Anal. Chem. 2012, 84 (14), 6079–6087. [[DOI](https://doi.org/10.1021/ac300673y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22720760/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal.%20Chem&title=Exploring%20Three-Dimensional%20Matrix-Assisted%20Laser%20Desorption/Ionization%20Imaging%20Mass%20Spectrometry%20Data:%20Three-Dimensional%20Spatial%20Segmentation%20of%20Mouse%20Kidney&author=D%20Trede&author=S%20Schiffler&author=M%20Becker&author=S%20Wirtz&author=K%20Steinhorst&volume=84&issue=14&publication_year=2012&pages=6079-6087&pmid=22720760&doi=10.1021/ac300673y&)]
+* (16).Oetjen J; Aichler M; Trede D; Strehlow J; Berger J; Heldmann S; Becker M; Gottschalk M; Kobarg JH; Wirtz S; et al.
+  MRI-Compatible Pipeline for Three-Dimensional MALDI Imaging Mass Spectrometry Using PAXgene Fixation. J Proteomics
+  2013, 90, 52–60. [[DOI](https://doi.org/10.1016/j.jprot.2013.03.013)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23558029/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Proteomics&title=MRI-Compatible%20Pipeline%20for%20Three-Dimensional%20MALDI%20Imaging%20Mass%20Spectrometry%20Using%20PAXgene%20Fixation&author=J%20Oetjen&author=M%20Aichler&author=D%20Trede&author=J%20Strehlow&author=J%20Berger&volume=90&publication_year=2013&pages=52-60&pmid=23558029&doi=10.1016/j.jprot.2013.03.013&)]
+* (17).Sinha TK; Khatib-Shahidi S; Yankeelov TE; Mapara K; Ehtesham M; Cornett DS; Dawant BM; Caprioli RM; Gore JC
+  Integrating Spatially Resolved Three-Dimensional MALDI IMS with in Vivo Magnetic Resonance Imaging. Nat Methods
+  2008, 5 (1), 57–59. [[DOI](https://doi.org/10.1038/nmeth1147)] [[PMC free article](/articles/PMC2649801/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18084298/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Nat%20Methods&title=Integrating%20Spatially%20Resolved%20Three-Dimensional%20MALDI%20IMS%20with%20in%20Vivo%20Magnetic%20Resonance%20Imaging&author=TK%20Sinha&author=S%20Khatib-Shahidi&author=TE%20Yankeelov&author=K%20Mapara&author=M%20Ehtesham&volume=5&issue=1&publication_year=2008&pages=57-59&pmid=18084298&doi=10.1038/nmeth1147&)]
+* (18).Pichat J; Iglesias JE; Yousry T; Ourselin S; Modat M
+  A Survey of Methods for 3D Histology Reconstruction. Med. Image Anal. 2018. [[DOI](https://doi.org/10.1016/j.media.2018.02.004)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29502034/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Image%20Anal&title=A%20Survey%20of%20Methods%20for%203D%20Histology%20Reconstruction&author=J%20Pichat&author=JE%20Iglesias&author=T%20Yousry&author=S%20Ourselin&author=M%20Modat&publication_year=2018&pmid=29502034&doi=10.1016/j.media.2018.02.004&)]
+* (19).Malandain G; Bardinet É; Nelissen K; Vanduffel W
+  Fusion of Autoradiographs with an MR Volume Using 2-D and 3-D Linear Transformations. Neuroimage
+  2004. [[DOI](https://doi.org/10.1016/j.neuroimage.2004.04.038)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15325358/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Neuroimage&title=Fusion%20of%20Autoradiographs%20with%20an%20MR%20Volume%20Using%202-D%20and%203-D%20Linear%20Transformations&author=G%20Malandain&author=%C3%89%20Bardinet&author=K%20Nelissen&author=W%20Vanduffel&publication_year=2004&pmid=15325358&doi=10.1016/j.neuroimage.2004.04.038&)]
+* (20).Pirro V; Alfaro CM; Jarmusch AK; Hattab EM; Cohen-Gadol AA; Cooks RG
+  Intraoperative Assessment of Tumor Margins during Glioma Resection by Desorption Electrospray Ionization-Mass Spectrometry. Proc. Natl. Acad. Sci. 2017. [[DOI](https://doi.org/10.1073/pnas.1706459114)] [[PMC free article](/articles/PMC5495278/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28607048/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci&title=Intraoperative%20Assessment%20of%20Tumor%20Margins%20during%20Glioma%20Resection%20by%20Desorption%20Electrospray%20Ionization-Mass%20Spectrometry&author=V%20Pirro&author=CM%20Alfaro&author=AK%20Jarmusch&author=EM%20Hattab&author=AA%20Cohen-Gadol&publication_year=2017&pmid=28607048&doi=10.1073/pnas.1706459114&)]
+* (21).Santagata S; Eberlin LS; Norton I; Calligaris D; Feldman DR; Ide JL; Liu X; Wiley JS; Vestal ML; Ramkissoon SH; et al.
+  Intraoperative Mass Spectrometry Mapping of an Onco-Metabolite to Guide Brain Tumor Surgery. Proc. Natl. Acad. Sci. 2014, 111 (30), 11121–11126. [[DOI](https://doi.org/10.1073/pnas.1404724111)] [[PMC free article](/articles/PMC4121790/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24982150/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci&title=Intraoperative%20Mass%20Spectrometry%20Mapping%20of%20an%20Onco-Metabolite%20to%20Guide%20Brain%20Tumor%20Surgery&author=S%20Santagata&author=LS%20Eberlin&author=I%20Norton&author=D%20Calligaris&author=DR%20Feldman&volume=111&issue=30&publication_year=2014&pages=11121-11126&pmid=24982150&doi=10.1073/pnas.1404724111&)]
+* (22).Seeley EH; Caprioli RM
+  Molecular Imaging of Proteins in Tissues by Mass Spectrometry. Proc. Natl. Acad. Sci. 2008. [[DOI](https://doi.org/10.1073/pnas.0801374105)] [[PMC free article](/articles/PMC2587620/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18776051/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Proc.%20Natl.%20Acad.%20Sci&title=Molecular%20Imaging%20of%20Proteins%20in%20Tissues%20by%20Mass%20Spectrometry&author=EH%20Seeley&author=RM%20Caprioli&publication_year=2008&pmid=18776051&doi=10.1073/pnas.0801374105&)]
+* (23).Verbeeck N; Spraggins JM; Murphy MJM; Wang H. dong
+  Deutch AY
+  Caprioli RM
+  Van de Plas R
+  Connecting Imaging Mass Spectrometry and Magnetic Resonance Imaging-Based Anatomical Atlases for Automated Anatomical Interpretation and Differential Analysis. Biochim. Biophys. Acta - Proteins Proteomics
+  2017. [[DOI](https://doi.org/10.1016/j.bbapap.2017.02.016)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28254588/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Biochim.%20Biophys.%20Acta%20-%20Proteins%20Proteomics&title=Connecting%20Imaging%20Mass%20Spectrometry%20and%20Magnetic%20Resonance%20Imaging-Based%20Anatomical%20Atlases%20for%20Automated%20Anatomical%20Interpretation%20and%20Differential%20Analysis&author=N%20Verbeeck&author=JM%20Spraggins&author=MJM%20Murphy&author=H.%20dong%20Wang&author=AY%20Deutch&publication_year=2017&pmid=28254588&doi=10.1016/j.bbapap.2017.02.016&)]
+* (24).Jones EA; Deininger SO; Hogendoorn PC; Deelder AM; McDonnell LA
+  Imaging Mass Spectrometry Statistical Analysis. J Proteomics
+  2012, 75 (16), 4962–4989. [[DOI](https://doi.org/10.1016/j.jprot.2012.06.014)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22743164/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Proteomics&title=Imaging%20Mass%20Spectrometry%20Statistical%20Analysis&author=EA%20Jones&author=SO%20Deininger&author=PC%20Hogendoorn&author=AM%20Deelder&author=LA%20McDonnell&volume=75&issue=16&publication_year=2012&pages=4962-4989&pmid=22743164&doi=10.1016/j.jprot.2012.06.014&)]
+* (25).Randall EC; Emdal KB; Laramy JK; Kim M; Roos A; Calligaris D; Regan MS; Gupta SK; Mladek AC; Carlson BL; et al.
+  Integrated Mapping of Pharmacokinetics and Pharmacodynamics in a Patient-Derived Xenograft Model of Glioblastoma. Nat. Commun. 2018, 9 (1). [[DOI](https://doi.org/10.1038/s41467-018-07334-3)] [[PMC free article](/articles/PMC6249307/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30464169/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Commun&title=Integrated%20Mapping%20of%20Pharmacokinetics%20and%20Pharmacodynamics%20in%20a%20Patient-Derived%20Xenograft%20Model%20of%20Glioblastoma.%20Nat&author=EC%20Randall&author=KB%20Emdal&author=JK%20Laramy&author=M%20Kim&author=A%20Roos&volume=9&issue=1&publication_year=2018&pmid=30464169&doi=10.1038/s41467-018-07334-3&)]
+* (26).Thiele H; Heldmann S; Trede D; Strehlow J; Wirtz S; Dreher W; Berger J; Oetjen J; Kobarg JH; Fischer B; et al.
+  2D and 3D MALDI-Imaging: Conceptual Strategies for Visualization and Data Mining. Biochimica et Biophysica Acta - Proteins and Proteomics. 2014, pp 117–137. [[DOI](https://doi.org/10.1016/j.bbapap.2013.01.040)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23467008/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Biochimica%20et%20Biophysica%20Acta%20-%20Proteins%20and%20Proteomics&title=2D%20and%203D%20MALDI-Imaging:%20Conceptual%20Strategies%20for%20Visualization%20and%20Data%20Mining&author=H%20Thiele&author=S%20Heldmann&author=D%20Trede&author=J%20Strehlow&author=S%20Wirtz&publication_year=2014&pages=117-137&pmid=23467008&doi=10.1016/j.bbapap.2013.01.040&)]
+* (27).Abdelmoula WM; Skraskova K; Balluff B; Carreira RJ; Tolner EA; Lelieveldt BP; van der Maaten L; Morreau H; van den Maagdenberg AM; Heeren RM; et al.
+  Automatic Generic Registration of Mass Spectrometry Imaging Data to Histology Using Nonlinear Stochastic Embedding. Anal Chem
+  2014, 86 (18), 9204–9211. [[DOI](https://doi.org/10.1021/ac502170f)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25133861/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal%20Chem&title=Automatic%20Generic%20Registration%20of%20Mass%20Spectrometry%20Imaging%20Data%20to%20Histology%20Using%20Nonlinear%20Stochastic%20Embedding&author=WM%20Abdelmoula&author=K%20Skraskova&author=B%20Balluff&author=RJ%20Carreira&author=EA%20Tolner&volume=86&issue=18&publication_year=2014&pages=9204-9211&pmid=25133861&doi=10.1021/ac502170f&)]
+* (28).van der Maaten L; Hinton G
+  Visualizing Data Using T-SNE. J. Mach. Learn. Res. 2008, 9, 2579–2605. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Mach.%20Learn.%20Res&title=Visualizing%20Data%20Using%20T-SNE&author=L%20van%20der%20Maaten&author=G%20Hinton&volume=9&publication_year=2008&pages=2579-2605&)]
+* (29).van der Maaten L
+  Accelerating T-SNE Using Tree-Based Algorithms. J. Mach. Learn. Res. 2014, 15, 3221–3245. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Mach.%20Learn.%20Res&title=Accelerating%20T-SNE%20Using%20Tree-Based%20Algorithms&author=L%20van%20der%20Maaten&volume=15&publication_year=2014&pages=3221-3245&)]
+* (30).Pezzotti N; Höllt T; Lelieveldt B; Eisemann E; Vilanova A
+  Hierarchical Stochastic Neighbor Embedding. Comput. Graph. Forum
+  2016, 35 (3), 21–30. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Comput.%20Graph.%20Forum&title=Hierarchical%20Stochastic%20Neighbor%20Embedding&author=N%20Pezzotti&author=T%20H%C3%B6llt&author=B%20Lelieveldt&author=E%20Eisemann&author=A%20Vilanova&volume=35&issue=3&publication_year=2016&pages=21-30&)]
+* (31).Abdelmoula WM; Pezzotti N; Hölt T; Dijkstra J; Vilanova A; McDonnell LA; Lelieveldt BPF
+  Interactive Visual Exploration of 3D Mass Spectrometry Imaging Data Using Hierarchical Stochastic Neighbor Embedding Reveals Spatiomolecular Structures at Full Data Resolution. J. Proteome Res. 2018. [[DOI](https://doi.org/10.1021/acs.jproteome.7b00725)] [[PMC free article](/articles/PMC5838640/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29430923/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Proteome%20Res&title=Interactive%20Visual%20Exploration%20of%203D%20Mass%20Spectrometry%20Imaging%20Data%20Using%20Hierarchical%20Stochastic%20Neighbor%20Embedding%20Reveals%20Spatiomolecular%20Structures%20at%20Full%20Data%20Resolution&author=WM%20Abdelmoula&author=N%20Pezzotti&author=T%20H%C3%B6lt&author=J%20Dijkstra&author=A%20Vilanova&publication_year=2018&pmid=29430923&doi=10.1021/acs.jproteome.7b00725&)]
+* (32).van Unen V; Höllt T; Pezzotti N; Li N; Reinders MJT; Eisemann E; Koning F; Vilanova A; Lelieveldt BP
+  F. Visual Analysis of Mass Cytometry Data by Hierarchical Stochastic Neighbour Embedding Reveals Rare Cell Types. Nat. Commun. 2017, 8 (1), 1740. [[DOI](https://doi.org/10.1038/s41467-017-01689-9)] [[PMC free article](/articles/PMC5700955/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29170529/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Nat.%20Commun&title=F.%20Visual%20Analysis%20of%20Mass%20Cytometry%20Data%20by%20Hierarchical%20Stochastic%20Neighbour%20Embedding%20Reveals%20Rare%20Cell%20Types&author=V%20van%20Unen&author=T%20H%C3%B6llt&author=N%20Pezzotti&author=N%20Li&author=MJT%20Reinders&volume=8&issue=1&publication_year=2017&pages=1740&pmid=29170529&doi=10.1038/s41467-017-01689-9&)]
+* (33).Carlson BL; Pokorny JL; Schroeder MA; Sarkaria JN
+  Establishment, Maintenance and in Vitro and in Vivo Applications of Primary Human Glioblastoma Multiforme (GBM) Xenograft Models for Translational Biology Studies and Drug Discovery; 2011. [[DOI](https://doi.org/10.1002/0471141755.ph1416s52)] [[PMC free article](/articles/PMC3129784/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21743824/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Establishment,%20Maintenance%20and%20in%20Vitro%20and%20in%20Vivo%20Applications%20of%20Primary%20Human%20Glioblastoma%20Multiforme%20(GBM)%20Xenograft%20Models%20for%20Translational%20Biology%20Studies%20and%20Drug%20Discovery&author=BL%20Carlson&author=JL%20Pokorny&author=MA%20Schroeder&author=JN%20Sarkaria&publication_year=2011&pmid=21743824&doi=10.1002/0471141755.ph1416s52&)]
+* (34).Park JG; Lee C
+  Skull Stripping Based on Region Growing for Magnetic Resonance Brain Images. Neuroimage
+  2009. [[DOI](https://doi.org/10.1016/j.neuroimage.2009.04.047)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19389477/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Neuroimage&title=Skull%20Stripping%20Based%20on%20Region%20Growing%20for%20Magnetic%20Resonance%20Brain%20Images&author=JG%20Park&author=C%20Lee&publication_year=2009&pmid=19389477&doi=10.1016/j.neuroimage.2009.04.047&)]
+* (35).Römpp A; Schramm T; Hester A; Klinkert I; Both J; Heeren RMA; Stöckli M; Spengler B
+  ImzML: Imaging Mass Spectrometry Markup Language: A Common Data Format for Mass Spectrometry Imaging. Methods Mol. Biol. 2011, 696, 205–224. [[DOI](https://doi.org/10.1007/978-1-60761-987-1_12)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21063949/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Methods%20Mol.%20Biol&title=ImzML:%20Imaging%20Mass%20Spectrometry%20Markup%20Language:%20A%20Common%20Data%20Format%20for%20Mass%20Spectrometry%20Imaging&author=A%20R%C3%B6mpp&author=T%20Schramm&author=A%20Hester&author=I%20Klinkert&author=J%20Both&volume=696&publication_year=2011&pages=205-224&pmid=21063949&doi=10.1007/978-1-60761-987-1_12&)]
+* (36).Race AM; Styles IB; Bunch J
+  Inclusive Sharing of Mass Spectrometry Imaging Data Requires a Converter for All. J. Proteomics
+  2012, 75 (16), 5111–5112. [[DOI](https://doi.org/10.1016/j.jprot.2012.05.035)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22641155/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Proteomics&title=Inclusive%20Sharing%20of%20Mass%20Spectrometry%20Imaging%20Data%20Requires%20a%20Converter%20for%20All&author=AM%20Race&author=IB%20Styles&author=J%20Bunch&volume=75&issue=16&publication_year=2012&pages=5111-5112&pmid=22641155&doi=10.1016/j.jprot.2012.05.035&)]
+* (37).Deininger SO; Cornett DS; Paape R; Becker M; Pineau C; Rauser S; Walch A; Wolski E
+  Normalization in MALDI-TOF Imaging Datasets of Proteins: Practical Considerations. Anal Bioanal Chem
+  2011, 401 (1), 167–181. [[DOI](https://doi.org/10.1007/s00216-011-4929-z)] [[PMC free article](/articles/PMC3124646/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21479971/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal%20Bioanal%20Chem&title=Normalization%20in%20MALDI-TOF%20Imaging%20Datasets%20of%20Proteins:%20Practical%20Considerations&author=SO%20Deininger&author=DS%20Cornett&author=R%20Paape&author=M%20Becker&author=C%20Pineau&volume=401&issue=1&publication_year=2011&pages=167-181&pmid=21479971&doi=10.1007/s00216-011-4929-z&)]
+* (38).Kullback S; Leibler RA
+  On Information and Sufficiency. Ann. Math. Stat. 1951, 22 (1), 79–86. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Ann.%20Math.%20Stat&title=On%20Information%20and%20Sufficiency&author=S%20Kullback&author=RA%20Leibler&volume=22&issue=1&publication_year=1951&pages=79-86&)]
+* (39).Hunter RS
+  Accuracy, Precision, and Stability of New Photoelectric Color-Difference Meter. J. Opt. Soc. Am. 1948, 38 (12), 1094. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Opt.%20Soc.%20Am&title=Accuracy,%20Precision,%20and%20Stability%20of%20New%20Photoelectric%20Color-Difference%20Meter&author=RS%20Hunter&volume=38&issue=12&publication_year=1948&pages=1094&)]
+* (40).Ibanez L; Schroeder W; Ng L; Cates J
+  The ITK Software Guide. ITK Softw. Guid. 2005, Second (May), 804. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=ITK%20Softw.%20Guid&title=The%20ITK%20Software%20Guide&author=L%20Ibanez&author=W%20Schroeder&author=L%20Ng&author=J%20Cates&publication_year=2005&pages=804&)]
+* (41).Klein S; Staring M; Murphy K; Viergever MA; Pluim JP
+  Elastix: A Toolbox for Intensity-Based Medical Image Registration. IEEE Trans Med Imaging
+  2010, 29 (1), 196–205. [[DOI](https://doi.org/10.1109/TMI.2009.2035616)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19923044/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=IEEE%20Trans%20Med%20Imaging&title=Elastix:%20A%20Toolbox%20for%20Intensity-Based%20Medical%20Image%20Registration&author=S%20Klein&author=M%20Staring&author=K%20Murphy&author=MA%20Viergever&author=JP%20Pluim&volume=29&issue=1&publication_year=2010&pages=196-205&pmid=19923044&doi=10.1109/TMI.2009.2035616&)]
+* (42).Viola P; Wells III WM
+  Alignment by Maximization of Mutual Information. Int. J. Comput. Vis. 1997, 24 (2), 137–154. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int.%20J.%20Comput.%20Vis&title=Alignment%20by%20Maximization%20of%20Mutual%20Information&author=P%20Viola&author=WM%20Wells%20III&volume=24&issue=2&publication_year=1997&pages=137-154&)]
+* (43).Unser M; Aldroubi A; Gerfen CR
+  A Multiresolution Image Registration Procedure Using Spline Pyramids. Proc. SPIE-Mathematical Imaging Wavelets Appl. Signal Image Process. 1993, 2034 (Nov), 160–170. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Signal%20Image%20Process&title=A%20Multiresolution%20Image%20Registration%20Procedure%20Using%20Spline%20Pyramids.%20Proc.%20SPIE-Mathematical%20Imaging%20Wavelets%20Appl&author=M%20Unser&author=A%20Aldroubi&author=CR%20Gerfen&volume=2034&publication_year=1993&pages=160-170&)]
+* (44).Unser M
+  Splines: A Perfect Fit for Signal and Image Processing. Signal Process. Mag. IEEE
+  1999, 16 (6), 22–38. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Signal%20Process.%20Mag.%20IEEE&title=Splines:%20A%20Perfect%20Fit%20for%20Signal%20and%20Image%20Processing&author=M%20Unser&volume=16&issue=6&publication_year=1999&pages=22-38&)]
+* (45).Abràmoff MD; Magalhães PJ; Ram SJ
+  Image Processing with ImageJ. Biophotonics International. 2004. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Biophotonics%20International&title=Image%20Processing%20with%20ImageJ&author=MD%20Abr%C3%A0moff&author=PJ%20Magalh%C3%A3es&author=SJ%20Ram&publication_year=2004&)]
+* (46).Wishart DS; Tzur D; Knox C; Eisner R; Guo AC; Young N; Cheng D; Jewell K; Arndt D; Sawhney S; et al.
+  HMDB: The Human Metabolome Database. Nucleic Acids Res. 2007. [[DOI](https://doi.org/10.1093/nar/gkl923)] [[PMC free article](/articles/PMC1899095/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17202168/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Nucleic%20Acids%20Res&title=HMDB:%20The%20Human%20Metabolome%20Database&author=DS%20Wishart&author=D%20Tzur&author=C%20Knox&author=R%20Eisner&author=AC%20Guo&publication_year=2007&pmid=17202168&doi=10.1093/nar/gkl923&)]
+* (47).Maintz JB; Viergever MA
+  A Survey of Medical Image Registration. Med. Image Anal. 1998, 2 (1), 1–36. [[DOI](https://doi.org/10.1016/s1361-8415(01)80026-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/10638851/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Image%20Anal&title=A%20Survey%20of%20Medical%20Image%20Registration&author=JB%20Maintz&author=MA%20Viergever&volume=2&issue=1&publication_year=1998&pages=1-36&pmid=10638851&doi=10.1016/s1361-8415(01)80026-8&)]
+* (48).Abdelmoula WM; Carreira RJ; Shyti R; Balluff B; van Zeijl RJ; Tolner EA; Lelieveldt BF; van den Maagdenberg AM; McDonnell LA; Dijkstra J
+  Automatic Registration of Mass Spectrometry Imaging Data Sets to the Allen Brain Atlas. Anal Chem
+  2014, 86 (8), 3947–3954. [[DOI](https://doi.org/10.1021/ac500148a)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24661141/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal%20Chem&title=Automatic%20Registration%20of%20Mass%20Spectrometry%20Imaging%20Data%20Sets%20to%20the%20Allen%20Brain%20Atlas&author=WM%20Abdelmoula&author=RJ%20Carreira&author=R%20Shyti&author=B%20Balluff&author=RJ%20van%20Zeijl&volume=86&issue=8&publication_year=2014&pages=3947-3954&pmid=24661141&doi=10.1021/ac500148a&)]
+* (49).Xiao G; Bloch BN; Chappelow J; Genega EM; Rofsky NM; Lenkinski RE; Tomaszewski J; Feldman MD; Rosen M; Madabhushi A
+  Determining Histology-MRI Slice Correspondences for Defining MRI-Based Disease Signatures of Prostate Cancer. Comput. Med. Imaging Graph. 2011. [[DOI](https://doi.org/10.1016/j.compmedimag.2010.12.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21255974/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Comput.%20Med.%20Imaging%20Graph&title=Determining%20Histology-MRI%20Slice%20Correspondences%20for%20Defining%20MRI-Based%20Disease%20Signatures%20of%20Prostate%20Cancer&author=G%20Xiao&author=BN%20Bloch&author=J%20Chappelow&author=EM%20Genega&author=NM%20Rofsky&publication_year=2011&pmid=21255974&doi=10.1016/j.compmedimag.2010.12.003&)]
+* (50).Ferrante E; Paragios N
+  Slice-to-Volume Medical Image Registration: A Survey. Med. Image Anal. 2017. [[DOI](https://doi.org/10.1016/j.media.2017.04.010)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28482198/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Image%20Anal&title=Slice-to-Volume%20Medical%20Image%20Registration:%20A%20Survey&author=E%20Ferrante&author=N%20Paragios&publication_year=2017&pmid=28482198&doi=10.1016/j.media.2017.04.010&)]
+* (51).Markelj P; Tomaževič D; Likar B; Pernuš F
+  A Review of 3D/2D Registration Methods for Image-Guided Interventions. Med. Image Anal. 2012. [[DOI](https://doi.org/10.1016/j.media.2010.03.005)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20452269/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Image%20Anal&title=A%20Review%20of%203D/2D%20Registration%20Methods%20for%20Image-Guided%20Interventions&author=P%20Markelj&author=D%20Toma%C5%BEevi%C4%8D&author=B%20Likar&author=F%20Pernu%C5%A1&publication_year=2012&pmid=20452269&doi=10.1016/j.media.2010.03.005&)]
+* (52).Park H; Piert MR; Khan A; Shah R; Hussain H; Siddiqui J; Chenevert TL; Meyer CR
+  Registration Methodology for Histological Sections and In Vivo Imaging of Human Prostate. Acad. Radiol. 2008. [[DOI](https://doi.org/10.1016/j.acra.2008.01.022)] [[PMC free article](/articles/PMC2646010/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18620123/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Acad.%20Radiol&title=Registration%20Methodology%20for%20Histological%20Sections%20and%20In%20Vivo%20Imaging%20of%20Human%20Prostate&author=H%20Park&author=MR%20Piert&author=A%20Khan&author=R%20Shah&author=H%20Hussain&publication_year=2008&pmid=18620123&doi=10.1016/j.acra.2008.01.022&)]
+* (53).Viergever MA; Maintz JBA; Klein S; Murphy K; Staring M; Pluim JPW
+  A Survey of Medical Image Registration – under Review. Med. Image Anal. 2016. [[DOI](https://doi.org/10.1016/j.media.2016.06.030)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27427472/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Image%20Anal&title=A%20Survey%20of%20Medical%20Image%20Registration%20%E2%80%93%20under%20Review&author=MA%20Viergever&author=JBA%20Maintz&author=S%20Klein&author=K%20Murphy&author=M%20Staring&publication_year=2016&pmid=27427472&doi=10.1016/j.media.2016.06.030&)]
+* (54).Gaffling S; Daum V; Steidl S; Maier A; Köstler H; Hornegger J
+  A Gauss-Seidel Iteration Scheme for Reference-Free 3-D Histological Image Reconstruction. IEEE Trans. Med. Imaging
+  2015. [[DOI](https://doi.org/10.1109/TMI.2014.2361784)] [[PMC free article](/articles/PMC4418037/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25312918/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=IEEE%20Trans.%20Med.%20Imaging&title=A%20Gauss-Seidel%20Iteration%20Scheme%20for%20Reference-Free%203-D%20Histological%20Image%20Reconstruction&author=S%20Gaffling&author=V%20Daum&author=S%20Steidl&author=A%20Maier&author=H%20K%C3%B6stler&publication_year=2015&pmid=25312918&doi=10.1109/TMI.2014.2361784&)]
+* (55).Wirtz S; Fischer B; Modersitzki J; Schmitt O
+  Super-Fast Elastic Registration of Histologic Images of a Whole Rat Brain for Three-Dimensional Reconstruction. Med. Imaging 2004 Image Process. Pts 1–3
+  2004. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Imaging%202004%20Image%20Process&title=Super-Fast%20Elastic%20Registration%20of%20Histologic%20Images%20of%20a%20Whole%20Rat%20Brain%20for%20Three-Dimensional%20Reconstruction&author=S%20Wirtz&author=B%20Fischer&author=J%20Modersitzki&author=O%20Schmitt&publication_year=2004&pages=1-3&)]
+* (56).Muenzing SEA; van Ginneken B; Murphy K; Pluim JPW
+  Supervised Quality Assessment of Medical Image Registration: Application to Intra-Patient CT Lung Registration. Med. Image Anal. 2012. [[DOI](https://doi.org/10.1016/j.media.2012.06.010)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22981428/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med.%20Image%20Anal&title=Supervised%20Quality%20Assessment%20of%20Medical%20Image%20Registration:%20Application%20to%20Intra-Patient%20CT%20Lung%20Registration&author=SEA%20Muenzing&author=B%20van%20Ginneken&author=K%20Murphy&author=JPW%20Pluim&publication_year=2012&pmid=22981428&doi=10.1016/j.media.2012.06.010&)]
+* (57).Ward AD; Crukley C; McKenzie CA; Montreuil J; Gibson E; Romagnoli C; Gomez JA; Moussa M; Chin J; Bauman G; et al.
+  Prostate: Registration of Digital Histopathologic Images to in Vivo MR Images Acquired by Using Endorectal Receive Coil. Radiology
+  2012. [[DOI](https://doi.org/10.1148/radiol.12102294)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22474671/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Radiology&title=Prostate:%20Registration%20of%20Digital%20Histopathologic%20Images%20to%20in%20Vivo%20MR%20Images%20Acquired%20by%20Using%20Endorectal%20Receive%20Coil&author=AD%20Ward&author=C%20Crukley&author=CA%20McKenzie&author=J%20Montreuil&author=E%20Gibson&publication_year=2012&pmid=22474671&doi=10.1148/radiol.12102294&)]
+* (58).Heijs B; Abdelmoula WM; Lou S; Briaire-de Bruijn IH; Dijkstra J; Bovée JVMG; McDonnell LA
+  Histology-Guided High-Resolution Matrix-Assisted Laser Desorption Ionization Mass Spectrometry Imaging. Anal. Chem. 2015, 87 (24), 11978–11983. [[DOI](https://doi.org/10.1021/acs.analchem.5b03610)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26595321/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Anal.%20Chem&title=Histology-Guided%20High-Resolution%20Matrix-Assisted%20Laser%20Desorption%20Ionization%20Mass%20Spectrometry%20Imaging&author=B%20Heijs&author=WM%20Abdelmoula&author=S%20Lou&author=IH%20Briaire-de%20Bruijn&author=J%20Dijkstra&volume=87&issue=24&publication_year=2015&pages=11978-11983&pmid=26595321&doi=10.1021/acs.analchem.5b03610&)]
+* (59).Dice LR
+  Measures of the Amount of Ecologic Association between Species. Ecology
+  1945, 26 (3), 297–302. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Ecology&title=Measures%20of%20the%20Amount%20of%20Ecologic%20Association%20between%20Species&author=LR%20Dice&volume=26&issue=3&publication_year=1945&pages=297-302&)]
+* (60).Kim M; Ma DJ; Calligaris D; Zhang S; Feathers RW; Vaubel RA; Meaux I; Mladek AC; Parrish KE; Jin F; et al.
+  Efficacy of the MDM2 Inhibitor SAR405838 in Glioblastoma Is Limited by Poor Distribution across the Blood-Brain Barrier. Mol. Cancer Ther. 2018. [[DOI](https://doi.org/10.1158/1535-7163.MCT-17-0600)] [[PMC free article](/articles/PMC6125211/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29970480/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mol.%20Cancer%20Ther&title=Efficacy%20of%20the%20MDM2%20Inhibitor%20SAR405838%20in%20Glioblastoma%20Is%20Limited%20by%20Poor%20Distribution%20across%20the%20Blood-Brain%20Barrier&author=M%20Kim&author=DJ%20Ma&author=D%20Calligaris&author=S%20Zhang&author=RW%20Feathers&publication_year=2018&pmid=29970480&doi=10.1158/1535-7163.MCT-17-0600&)]
+
+Associated Data
+---------------
+
+*This section collects any data citations, data availability statements, or supplementary materials included in this article.*
+
+### Supplementary Materials
+
+Supplementary Information
+
+[NIHMS1035893-supplement-Supplementary\_Information.pdf](/articles/instance/6691508/bin/NIHMS1035893-supplement-Supplementary_Information.pdf) (1.3MB, pdf)
+
+![Close](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/usa-icons/close.svg)
+
+ACTIONS
+-------
+
+* [![View on publisher site icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/launch.svg)](https://doi.org/10.1021/acs.analchem.9b00854)
+* [![Download PDF icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/file_download.svg)](pdf/nihms-1035893.pdf)
+* ![Cite icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/format_quote.svg)
+* ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/action-bookmark-full.svg)
+* ![Permalink icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/share.svg)
+
+  PERMALINK
+  ---------
+
+  ![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/content_copy.svg)
+  Copy
+
+RESOURCES
+---------
+
+### Similar articles
+
+### Cited by other articles
+
+### Links to NCBI Databases
+
+Cite
+----
+
+![Close icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/close.svg)
+
+* ![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/content_copy.svg)
+  Copy
+* [![Download icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/file_download.svg)
+  Download .nbib
+  .nbib](# "Download a file for external citation management software")
+* Format:
+
+
+  AMA
+
+  APA
+
+  MLA
+
+  NLM
+
+Add to Collections
+------------------
+
+Create a new collection
+
+Add to an existing collection
+
+
+
+Name your collection
+\*
+
+Choose a collection
+
+
+
+Unable to load your collection due to an error  
+[Please try again](#)
+
+Add
+
+Cancel
+
+Follow NCBI
+
+[NCBI on X (formerly known as Twitter)](https://twitter.com/ncbi)
+[NCBI on Facebook](https://www.facebook.com/ncbi.nlm)
+[NCBI on LinkedIn](https://www.linkedin.com/company/ncbinlm)
+[NCBI on GitHub](https://github.com/ncbi)
+[NCBI RSS feed](https://ncbiinsights.ncbi.nlm.nih.gov/)
+
+Connect with NLM
+
+[NLM on X (formerly known as Twitter)](https://twitter.com/nlm_nih)
+[NLM on Facebook](https://www.facebook.com/nationallibraryofmedicine)
+[NLM on YouTube](https://www.youtube.com/user/NLMNIH)
+
+[National Library of Medicine](https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/%4038.9959508,
+            -77.101021,17z/data%3D!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb%3A0x19156f88b27635b8!8m2!3d38.9959508!
+            4d-77.0988323)
+
+* [Web Policies](https://www.nlm.nih.gov/web_policies.html)
+* [FOIA](https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office)
+* [HHS Vulnerability Disclosure](https://www.hhs.gov/vulnerability-disclosure-policy/index.html)
+
+* [Help](https://support.nlm.nih.gov/)
+* [Accessibility](https://www.nlm.nih.gov/accessibility.html)
+* [Careers](https://www.nlm.nih.gov/careers/careers.html)
+
+* [NLM](https://www.nlm.nih.gov/)
+* [NIH](https://www.nih.gov/)
+* [HHS](https://www.hhs.gov/)
+* [USA.gov](https://www.usa.gov/)
+
+
+
+Back to Top
+![back to top icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/a2b04810/var/data/static/img/arrow_upward.svg)
+
+---
+## Fast and accurate registration techniques for affine and nonrigid ...
+**URL:** https://pubmed.ncbi.nlm.nih.gov/19936927/
+
+Fast and accurate registration techniques for affine and nonrigid alignment of MR brain images - PubMed
+
+
+
+
+This site needs JavaScript to work properly. Please enable it to take advantage of the complete set of features!
+
+Clipboard, Search History, and several other advanced features are temporarily unavailable.
+
+[Skip to main page content](#article-details)
+
+
+![U.S. flag](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/favicons/favicon-57.png)
+
+An official website of the United States government
+
+Here's how you know
+
+![Dot gov](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/icon-dot-gov.svg)
+
+**The .gov means it’s official.**
+  
+Federal government websites often end in .gov or .mil. Before
+sharing sensitive information, make sure you’re on a federal
+government site.
+
+![Https](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/icon-https.svg)
+
+**The site is secure.**
+  
+The **https://** ensures that you are connecting to the
+official website and that any information you provide is encrypted
+and transmitted securely.
+
+[![NIH NLM Logo](https://cdn.ncbi.nlm.nih.gov/coreutils/nwds/img/logos/AgencyLogo.svg)](https://www.ncbi.nlm.nih.gov/)
+
+[Log in](https://account.ncbi.nlm.nih.gov)
+
+
+
+Show account info
+
+Close
+
+#### Account
+
+Logged in as:  
+**username**
+
+* [Dashboard](/myncbi/)
+* [Publications](/myncbi/collections/bibliography/)
+* [Account settings](/account/settings/)
+* [Log out](/account/signout/)
+
+[Access keys](https://www.ncbi.nlm.nih.gov/guide/browsers/#ncbi_accesskeys)
+[NCBI Homepage](https://www.ncbi.nlm.nih.gov)
+[MyNCBI Homepage](/myncbi/)
+[Main Content](#maincontent)
+[Main Navigation](#)
+
+
+
+
+
+[![pubmed logo](https://cdn.ncbi.nlm.nih.gov/pubmed/9fea6d21-07b4-4726-b151-fb89a024b8ad/core/images/pubmed-logo-blue.svg)](/)
+
+
+Search:
+Search
+
+
+
+[Advanced](/advanced/)
+[Clipboard](/clipboard/)
+
+[User Guide](/help/)
+
+Save
+Email
+
+Send to
+
+* [Clipboard](#)
+* [My Bibliography](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F19936927%2F%23open-bibliography-panel)
+* [Collections](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F19936927%2F%23open-collections-panel)
+* [Citation manager](#)
+
+Display options
+
+Display options
+
+Format
+
+Abstract
+PubMed
+PMID
+
+Save citation to file
+---------------------
+
+Format:
+
+Summary (text)
+PubMed
+PMID
+Abstract (text)
+CSV
+
+Create file
+
+Cancel
+
+Email citation
+--------------
+
+Email address has not been verified. Go to
+[My NCBI account settings](https://account.ncbi.nlm.nih.gov/settings/)
+to confirm your email and then refresh this page.
+
+To:
+
+Subject:
+
+Body:
+
+Format:
+
+Summary
+Summary (text)
+Abstract
+Abstract (text)
+
+MeSH and other data
+
+Send email
+
+Cancel
+
+### Add to Collections
+
+* Create a new collection
+* Add to an existing collection
+
+Name your collection:
+
+
+Name must be less than 100 characters
+
+Choose a collection:
+
+
+
+Unable to load your collection due to an error  
+[Please try again](#)
+
+Add
+
+Cancel
+
+### Add to My Bibliography
+
+* My Bibliography
+
+Unable to load your delegates due to an error  
+[Please try again](#)
+
+Add
+
+Cancel
+
+Your saved search
+-----------------
+
+Name of saved search:
+
+Search terms:
+
+[Test search terms](#)
+
+Would you like email updates of new search results?
+
+Saved Search Alert Radio Buttons
+
+* Yes
+* No
+
+Email:
+ ([change](https://www.ncbi.nlm.nih.gov/account/settings/))
+
+Frequency:
+
+Monthly
+Weekly
+Daily
+
+Which day?
+
+The first Sunday
+The first Monday
+The first Tuesday
+The first Wednesday
+The first Thursday
+The first Friday
+The first Saturday
+The first day
+The first weekday
+
+Which day?
+
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+
+Report format:
+
+Summary
+Summary (text)
+Abstract
+Abstract (text)
+PubMed
+
+Send at most:
+
+1 item
+5 items
+10 items
+20 items
+50 items
+100 items
+200 items
+
+Send even when there aren't any new results
+
+Optional text in email:
+
+Save
+
+Cancel
+
+Create a file for external citation management software
+-------------------------------------------------------
+
+Create file
+
+Cancel
+
+Your RSS Feed
+-------------
+
+Name of RSS Feed:
+
+Number of items displayed:
+
+5
+10
+15
+20
+50
+100
+
+Create RSS
+
+Cancel
+
+RSS Link
+
+
+Copy
+
+### Full text links
+
+[![Springer full text link](https://cdn.ncbi.nlm.nih.gov/corehtml/query/egifs/http:--production.springer.de-OnlineResources-Logos-springerlink.gif)
+Springer](https://doi.org/10.1007/s10439-009-9840-9 "See full text options at Springer")
+
+[Full text links](#)
+
+### Actions
+
+Cite
+
+Collections
+
+Add to Collections
+
+* Create a new collection
+* Add to an existing collection
+
+Name your collection:
+
+Name must be less than 100 characters
+
+Choose a collection:
+
+Unable to load your collection due to an error  
+[Please try again](#)
+
+Add
+Cancel
+
+Permalink
+
+Permalink
+
+Copy
+
+Display options
+
+Display options
+
+Format
+AbstractPubMedPMID
+
+### Page navigation
+
+* [Title & authors](#heading)
+* [Abstract](#abstract)
+* [Publication types](#publication-types)
+* [MeSH terms](#mesh-terms)
+* [LinkOut - more resources](#linkout)
+
+Title & authors
+Abstract
+Publication types
+MeSH terms
+LinkOut - more resources
+
+
+
+
+
+
+Ann Biomed Eng
+
+Actions
+
+* [Search in PubMed](/?term=%22Ann+Biomed+Eng%22%5Bjour%5D&sort=date&sort_order=desc)
+* [Search in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=%22Ann+Biomed+Eng%22%5BTitle+Abbreviation%5D)
+* [Add to Search](#)
+
+. 2010 Jan;38(1):138-57.
+
+doi: 10.1007/s10439-009-9840-9.
+
+Epub 2009 Nov 20.
+
+Fast and accurate registration techniques for affine and nonrigid alignment of MR brain images
+==============================================================================================
+
+[Jia-Xiu Liu](/?term=Liu+JX&cauthor_id=19936927)[1](#full-view-affiliation-1 "Department of Computer Science, National Chiao Tung University, 1001 University Road, Hsinchu, 300, Taiwan. jsliu@csie.nctu.edu.tw"), [Yong-Sheng Chen](/?term=Chen+YS&cauthor_id=19936927), [Li-Fen Chen](/?term=Chen+LF&cauthor_id=19936927)
+
+Affiliations
+
+Expand
+
+### Affiliation
+
+* 1 Department of Computer Science, National Chiao Tung University, 1001 University Road, Hsinchu, 300, Taiwan. jsliu@csie.nctu.edu.tw
+
+* PMID:
+  **19936927**
+* DOI:
+  [10.1007/s10439-009-9840-9](https://doi.org/10.1007/s10439-009-9840-9)
+
+Item in Clipboard
+
+Fast and accurate registration techniques for affine and nonrigid alignment of MR brain images
+==============================================================================================
+
+Jia-Xiu Liu et al.
+
+Ann Biomed Eng.
+
+2010 Jan.
+
+Show details
+
+Display options
+
+Display options
+
+Format
+
+Abstract
+PubMed
+PMID
+
+Ann Biomed Eng
+
+Actions
+
+* [Search in PubMed](/?term=%22Ann+Biomed+Eng%22%5Bjour%5D&sort=date&sort_order=desc)
+* [Search in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=%22Ann+Biomed+Eng%22%5BTitle+Abbreviation%5D)
+* [Add to Search](#)
+
+. 2010 Jan;38(1):138-57.
+
+doi: 10.1007/s10439-009-9840-9.
+
+Epub 2009 Nov 20.
+
+### Authors
+
+[Jia-Xiu Liu](/?term=Liu+JX&cauthor_id=19936927)[1](#short-view-affiliation-1 "Department of Computer Science, National Chiao Tung University, 1001 University Road, Hsinchu, 300, Taiwan. jsliu@csie.nctu.edu.tw"), [Yong-Sheng Chen](/?term=Chen+YS&cauthor_id=19936927), [Li-Fen Chen](/?term=Chen+LF&cauthor_id=19936927)
+
+### Affiliation
+
+* 1 Department of Computer Science, National Chiao Tung University, 1001 University Road, Hsinchu, 300, Taiwan. jsliu@csie.nctu.edu.tw
+
+* PMID:
+  **19936927**
+* DOI:
+  [10.1007/s10439-009-9840-9](https://doi.org/10.1007/s10439-009-9840-9)
+
+Item in Clipboard
+
+Full text links
+Cite
+
+Display options
+
+Display options
+
+Format
+AbstractPubMedPMID
+
+Abstract
+--------
+
+Registration of magnetic resonance brain images is a geometric operation that determines point-wise correspondences between two brains. It remains a difficult task due to the highly convoluted structure of the brain. This paper presents novel methods, Brain Image Registration Tools (BIRT), that can rapidly and accurately register brain images by utilizing the brain structure information estimated from image derivatives. Source and target image spaces are related by affine transformation and non-rigid deformation. The deformation field is modeled by a set of Wendland's radial basis functions hierarchically deployed near the salient brain structures. In general, nonlinear optimization is heavily engaged in the parameter estimation for affine/non-rigid transformation and good initial estimates are thus essential to registration performance. In this work, the affine registration is initialized by a rigid transformation, which can robustly estimate the orientation and position differences of brain images. The parameters of the affine/non-rigid transformation are then hierarchically estimated in a coarse-to-fine manner by maximizing an image similarity measure, the correlation ratio, between the involved images. T1-weighted brain magnetic resonance images were utilized for performance evaluation. Our experimental results using four 3-D image sets demonstrated that BIRT can efficiently align images with high accuracy compared to several other algorithms, and thus is adequate to the applications which apply registration process intensively. Moreover, a voxel-based morphometric study quantitatively indicated that accurate registration can improve both the sensitivity and specificity of the statistical inference results.
+
+[PubMed Disclaimer](/disclaimer/)
+
+Publication types
+-----------------
+
+* Research Support, Non-U.S. Gov't
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Research+Support%2C+Non-U.S.+Gov%27t%22%5Bpt%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Research+Support%2C+Non-U.S.+Gov%27t)
+  + [Add to Search](#)
+
+MeSH terms
+----------
+
+* Algorithms\*
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Algorithms%22%5BMAJR%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Algorithms)
+  + [Add to Search](#)
+* Brain / diagnostic imaging\*
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Brain%2Fdiagnostic+imaging%22%5BMAJR%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Brain)
+  + [Add to Search](#)
+* Humans
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Humans%22%5BMeSH%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Humans)
+  + [Add to Search](#)
+* Imaging, Three-Dimensional / instrumentation
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Imaging%2C+Three-Dimensional%2Finstrumentation%22%5BMeSH%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Imaging%2C+Three-Dimensional)
+  + [Add to Search](#)
+* Imaging, Three-Dimensional / methods\*
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Imaging%2C+Three-Dimensional%2Fmethods%22%5BMAJR%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Imaging%2C+Three-Dimensional)
+  + [Add to Search](#)
+* Magnetic Resonance Imaging / instrumentation
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Magnetic+Resonance+Imaging%2Finstrumentation%22%5BMeSH%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Magnetic+Resonance+Imaging)
+  + [Add to Search](#)
+* Magnetic Resonance Imaging / methods\*
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Magnetic+Resonance+Imaging%2Fmethods%22%5BMAJR%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Magnetic+Resonance+Imaging)
+  + [Add to Search](#)
+* Radiography
+
+  Actions
+
+  + [Search in PubMed](/?term=%22Radiography%22%5BMeSH%5D&sort=date&sort_order=desc)
+  + [Search in MeSH](https://www.ncbi.nlm.nih.gov/mesh?term=Radiography)
+  + [Add to Search](#)
+
+LinkOut - more resources
+------------------------
+
+* ### Full Text Sources
+
+  + [Ovid Technologies, Inc.](https://www.ovid.com/19936927.pmid)
+  + [Springer](https://doi.org/10.1007/s10439-009-9840-9)
+* ### Medical
+
+  + [MedlinePlus Health Information](https://medlineplus.gov/mriscans.html)
+
+**Full text links**
+[x]
+
+[![Springer full text link](https://cdn.ncbi.nlm.nih.gov/corehtml/query/egifs/http:--production.springer.de-OnlineResources-Logos-springerlink.gif)
+Springer](https://doi.org/10.1007/s10439-009-9840-9 "See full text options at Springer")
+
+[x]
+
+Cite
+
+Copy
+
+
+
+Download .nbib
+.nbib
+
+Format:
+
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+**Send To**
+
+* [Clipboard](#)
+* [Email](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F19936927%2F%23open-email-panel)
+* [Save](#)
+* [My Bibliography](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F19936927%2F%23open-bibliography-panel)
+* [Collections](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F19936927%2F%23open-collections-panel)
+* [Citation Manager](#)
+
+[x]
+
+NCBI Literature Resources
+
+[MeSH](https://www.ncbi.nlm.nih.gov/mesh/)
+[PMC](https://www.ncbi.nlm.nih.gov/pmc/)
+[Bookshelf](https://www.ncbi.nlm.nih.gov/books)
+[Disclaimer](/disclaimer/)
+
+The PubMed wordmark and PubMed logo are registered trademarks of the U.S. Department of Health and Human Services (HHS). Unauthorized use of these marks is strictly prohibited.
+
+
+
+Follow NCBI
+
+[Twitter](https://twitter.com/ncbi)
+[Facebook](https://www.facebook.com/ncbi.nlm)
+[LinkedIn](https://www.linkedin.com/company/ncbinlm)
+[GitHub](https://github.com/ncbi)
+
+[Connect with NLM](https://www.nlm.nih.gov/socialmedia/index.html)
+
+* [Twitter](https://twitter.com/NLM_NIH)
+* [SM-Facebook](https://www.facebook.com/nationallibraryofmedicine)
+* [SM-Youtube](https://www.youtube.com/user/NLMNIH)
+
+National Library of Medicine  
+[8600 Rockville Pike  
+Bethesda, MD 20894](https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/@38.9959508,-77.101021,17z/data=!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb:0x19156f88b27635b8!8m2!3d38.9959508!4d-77.0988323)
+
+[Web Policies](https://www.nlm.nih.gov/web_policies.html)  
+[FOIA](https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office)  
+[HHS Vulnerability Disclosure](https://www.hhs.gov/vulnerability-disclosure-policy/index.html)
+
+[Help](https://support.nlm.nih.gov/)  
+[Accessibility](https://www.nlm.nih.gov/accessibility.html)  
+[Careers](https://www.nlm.nih.gov/careers/careers.html)
+
+* [NLM](//www.nlm.nih.gov/)
+* [NIH](https://www.nih.gov/)
+* [HHS](https://www.hhs.gov/)
+* [USA.gov](https://www.usa.gov/)
+
+---
+## A multimodal pipeline for image correction and registration of mass ...
+**URL:** https://ui.adsabs.harvard.edu/abs/2023AcAC.128341969T/abstract
+
+A multimodal pipeline for image correction and registration of mass spectrometry imaging with microscopy - ADS
+
+
+
+
+
+
+Now on home page
+
+* [![ads icon](/styles/img/transparent_logo.svg)
+
+  **ads**
+  =======](/)
+
+* [Enable full ADS](/core/never/abs/2023AcAC.128341969T/abstract)
+
+### view
+
+[Abstract](/abs/2023AcAC.128341969T/abstract)
+
+[Citations
+(3)](/abs/2023AcAC.128341969T/citations)
+[References
+(14)](/abs/2023AcAC.128341969T/references)
+
+Co-Reads
+
+[Similar Papers](/abs/2023AcAC.128341969T/similar)
+
+Volume Content
+
+Graphics
+
+[Metrics
+
+[Export Citation](/abs/2023AcAC.128341969T/exportcitation)](/abs/2023AcAC.128341969T/metrics)
+
+ADS
+---
+
+A multimodal pipeline for image correction and registration of mass spectrometry imaging with microscopy
+--------------------------------------------------------------------------------------------------------
+
+* [Tang, Weiwei](/search/?q=author%3A%22Tang%2C+Weiwei%22)
+;* [Li, Zhen](/search/?q=author%3A%22Li%2C+Zhen%22)
+;* [Zou, Yuchen](/search/?q=author%3A%22Zou%2C+Yuchen%22)
+;* [Liao, Jun](/search/?q=author%3A%22Liao%2C+Jun%22)
+;* [Li, Bin](/search/?q=author%3A%22Li%2C+Bin%22)
+
+#### Abstract
+
+The integration of matrix-assisted laser desorption/ionization mass spectrometry imaging (MALDI MSI) and histology plays a pivotal role in advancing our understanding of complex heterogeneous tissues, which provides a comprehensive description of biological tissue with both wide molecule coverage and high lateral resolution. Herein, we proposed a novel strategy for the correction and registration of MALDI MSI data with hematoxylin & eosin (H&E) staining images. To overcome the challenges of discrepancies in spatial resolution towards the unification of the two imaging modalities, a deep learning-based interpolation algorithm for MALDI MSI data was constructed, which enables spatial coherence and the following orientation matching between images. Coupled with the affine transformation (AT) and the subsequent moving least squares algorithm, the two types of images from one rat brain tissue section were aligned automatically with high accuracy. Moreover, we demonstrated the practicality of the developed pipeline by projecting it to a rat cerebral ischemia-reperfusion injury model, which would help decipher the link between molecular metabolism and pathological interpretation towards microregion. This new approach offers the chance for other types of bioimaging to boost the field of multimodal image fusion.
+
+  
+
+Publication:
+:   Analytica Chimica Acta
+
+Pub Date:
+:   December 2023
+
+DOI:
+:   [10.1016/j.aca.2023.341969](/link_gateway/2023AcAC.128341969T/doi:10.1016/j.aca.2023.341969)
+
+Bibcode:
+:   [2023AcAC.128341969T](/abs/2023AcAC.128341969T/abstract)
+
+Keywords:
+:   * Multimodal image registration;
+    * H&amp;E image;
+    * Ion image;
+    * Deep learning;
+    * Stroke model
+
+full text sources
+
+Elsevier
+
+|
+
+© The SAO Astrophysics Data System
+
+adshelp[at]cfa.harvard.edu
+
+The ADS is operated by the Smithsonian Astrophysical Observatory under NASA Cooperative
+Agreement *80NSSC21M0056*
+
+[![Smithsonian logo](/styles/img/smithsonian-logo.svg)](http://www.si.edu)
+
+[![Harvard Center for Astrophysics logo](/styles/img/cfa.png)](https://www.cfa.harvard.edu/)
+
+[![NASA logo](/styles/img/nasa-partner.svg)](http://www.nasa.gov)
+
+\*The material contained in this document is based upon work supported by a National Aeronautics and Space
+Administration (NASA) grant or cooperative agreement. Any opinions, findings, conclusions or recommendations
+expressed in this material are those of the author and do not necessarily reflect the views of NASA.
+
+Resources
+
+* [About ADS](/about/)
+* [ADS Help](//ui.adsabs.harvard.edu/help/)
+* [What's New](//ui.adsabs.harvard.edu/help/whats_new/)
+* [Careers@ADS](/about/careers/)
+* [Web Accessibility Policy](//ui.adsabs.harvard.edu/help/accessibility/)
+
+Social
+
+* [@adsabs](//twitter.com/adsabs)
+* [ADS Blog](//ui.adsabs.harvard.edu/blog/)
+
+Project
+
+* [Switch to full ADS](/core/never)
+* [Is ADS down?
+  (or is it just me...)](https://adsisdownorjustme.herokuapp.com/)
+* [Smithsonian Institution](http://www.si.edu)
+* [Smithsonian Privacy
+  Notice](http://www.si.edu/Privacy)
+* [Smithsonian Terms of
+  Use](http://www.si.edu/Termsofuse)
+* [Smithsonian
+  Astrophysical Observatory](http://www.cfa.harvard.edu/sao)
+* [NASA](http://www.nasa.gov)
+
+🌓
+
+---
